@@ -1,16 +1,16 @@
 {
   "date": "2026-12-22",
   "date_long": "Tuesday, 22 December 2026",
-  "generated_at": "2026-12-22T20:17:30+09:00",
-  "overview": "Global politics this week are dominated by escalating technological and geopolitical friction between the US and China following new US semiconductor export restrictions, alongside leadership transitions and security crises spanning the Middle East, Eastern Europe, and the United Nations. Washington's tougher tech stance prompted immediate threats of Chinese retaliation and tech market shifts, while the UN Security Council averted an administrative crisis by naming an interim chief amid deep member-state divisions. Meanwhile, regional flashpoints from the Persian Gulf and Sudan to the Taiwan Strait and Ukraine continue to test international diplomacy.",
+  "generated_at": "2026-12-22T21:49:53+09:00",
+  "overview": "Global politics on December 22, 2026, was dominated by major geopolitical friction, including sweeping US legislation targeting semiconductor exports to China and escalating military and diplomatic tensions surrounding Cuba and the Middle East. Meanwhile, the UN Security Council averted an immediate leadership vacuum by tapping veteran official Catherine Pollard as interim chief, and new Israeli Prime Minister Gadi Eisenkot headed to Florida for high-stakes talks with US President Donald Trump.",
   "stories": [
     {
       "key": "us-china-chip-export-controls",
-      "headline": "US Congress Passes Strict AI Chip Export Controls as China and EU Criticise Move",
+      "headline": "US Congress passes sweeping AI chip export restrictions",
       "region": "US",
       "theme": "Trade & sanctions",
-      "summary": "The US Congress has unanimously passed sweeping legislation to tighten controls on advanced semiconductor chip exports to China, following an artificial intelligence scandal involving Nvidia. Beijing's Commerce Ministry denounced the restrictions as egregious and vowed countermeasures, while the European Commission also expressed regret over the measure. As Chinese tech firms like ByteDance, Alibaba, and Tencent reportedly pivot to commitments with Intel, Asian markets have reacted with tech stock slumps.",
-      "coverage_note": "Asian outlets emphasize the immediate market shock and supply chain shifts, while European coverage highlights the European Commission's diplomatic regret over the collateral impact on trade.",
+      "summary": "The US House of Representatives has unanimously passed legislation tightening advanced semiconductor export controls on China, prompted by a high-profile scandal at Nvidia. Beijing slammed the move as egregious and vowed countermeasures, while the European Commission also expressed regret over the restrictions, which have sent ripples through global tech markets.",
+      "coverage_note": "Asian financial outlets focused heavily on the immediate slump in tech stocks and alternative chip commitments, while European and US reports emphasized the diplomatic friction with Beijing and Brussels.",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
         "credit": "BBC World",
@@ -24,8 +24,8 @@
         },
         {
           "source": "France 24",
-          "title": "EU 'regrets' adoption of new US chip export restrictions as China vows 'countermeasures'",
-          "link": "https://www.france24.com/en/tv-shows/business/20261222-eu-regrets-adoption-of-new-us-chip-export-restrictions-while-china-vows-countermeasures"
+          "title": "US House approves chip export controls",
+          "link": "https://www.france24.com/en/us-house-approves-chip-export-controls"
         },
         {
           "source": "Nikkei Asia",
@@ -33,19 +33,64 @@
           "link": "https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill"
         },
         {
-          "source": "SCMP",
-          "title": "ByteDance, Alibaba, Tencent pledge to buy 2 million Intel AI chips as Nvidia falters",
-          "link": "https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters"
+          "source": "The Hindu",
+          "title": "U.S. lawmakers pass chip export restrictions aimed at China",
+          "link": "https://www.thehindu.com/news/international/us-lawmakers-pass-chip-export-restrictions-aimed-at-china/article71844117.ece"
+        },
+        {
+          "source": "Reuters",
+          "title": "US House approves broad chips export-control legislation, sends bill to Trump",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVzhFcjJmc2tHUzBQMFlTbWhvUHlWbC1KVzJNYURTRGNBNUd6dEtKd1hSTHlzLVA4b1lsZU41d1ZMcWplX0Y0M1VNOHVROV82NG51MVo2aWlsNmgxUEFobzhUeno3M2tZUjRRZUxRQlg1OEUxZFBkZzh3YzM1NlMwcGJEby16Tk9PSmNvbnBXbnU0c29JbVB4OWI5bmlqQQ?oc=5"
+        },
+        {
+          "source": "AP",
+          "title": "Global shares are mixed after US approves chip exports controls on China",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZVlBd2dPOFhqWXZGVWtla3JZOHlhbDdxVlphdzYzWEZWZVc2YjFYOWxuVUhXbXRGSnliajNYR0R3R2kyLW81Y0RhWEdpbjBWalY3M1IzZ25UeHBrTF8wTDllRUxDYWdpaVJDNHpyVkVWamZiWk9GLWg1eS1QbndFczNjUUQ0UnNVSUZvT0JIZ25hTHhDbVp2cFF1MA?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "israel-us-eisenkot-trump",
+      "headline": "New Israeli PM Eisenkot heads to Florida to meet Trump",
+      "region": "Middle East",
+      "theme": "Diplomacy & summits",
+      "summary": "Israel's newly installed Prime Minister, Gadi Eisenkot, is traveling to Florida for his first overseas visit to meet US President Donald Trump. The meeting aims to reset bilateral ties strained during Benjamin Netanyahu's tenure, with Iran, Gaza, and regional security high on the agenda as the new Israeli government attempts a diplomatic pivot.",
+      "coverage_note": "",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "source": "BBC World",
+          "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+          "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "France 24",
+          "title": "Gadi Eisenkot to meet with Trump in Florida",
+          "link": "https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida"
+        },
+        {
+          "source": "The Hindu",
+          "title": "Trump, Israel's Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
+          "link": "https://www.thehindu.com/news/international/trump-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/article71844008.ece"
+        },
+        {
+          "source": "AP",
+          "title": "Israel's new prime minister discusses Gaza peace plan before trip to US for a meeting with Trump",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObWdlWExxUFdDbWp4Z2tJMmw3eW4zbmF6SjFlNGRwY2V4Z3MxYjRyeldhMGpzUGNVX2RUMVZLckp6ZUZ6ZmV2UkJ2ZVBKN3AxSjhpY2xLQ3lNLTg4X1NDVjBtMFBXWjRjcGQ1b2E2M1AxOW94RThvVXpHTlJsVGtMa3hvY0hJSnZqd1JQV0I0UEhZYmxBcHF0S0tPTkd5ekI0V0RwZ1Rn?oc=5"
         }
       ]
     },
     {
       "key": "un-interim-secretary-general",
-      "headline": "UN Security Council Selects Catherine Pollard as Interim Secretary-General",
+      "headline": "UN Security Council picks Catherine Pollard as interim chief",
       "region": "Global / other",
       "theme": "Diplomacy & summits",
-      "summary": "Faced with a deep deadlock among the five permanent Security Council members over a permanent successor to Antonio Guterres, the UN Security Council has unanimously recommended veteran UN official Catherine Pollard of Guyana as caretaker secretary-general for two months starting January 1. The compromise choice averts an unprecedented leadership vacuum at the global body, though analysts attribute the logjam to persistent geopolitical rifts between Washington and Moscow.",
-      "coverage_note": "Western wires focus on the technical mechanics of the appointment and Pollard's financial background, whereas regional reports highlight the underlying diplomatic dysfunction between major powers.",
+      "summary": "Faced with a deadlock among permanent members over a permanent successor to outgoing UN Secretary-General António Guterres, the Security Council has recommended veteran UN official Catherine Pollard to serve as caretaker leader starting January 1. The two-month interim arrangement comes as wider geopolitical divisions complicate global multilateral governance.",
+      "coverage_note": "",
       "image": {
         "url": "https://s.france24.com/media/display/01cd41ce-fde9-11f1-9f2a-93f4f5b28d02/w:1024/p:16x9/EN-20261222-090925-091101-CS.jpg",
         "credit": "France 24",
@@ -58,6 +103,11 @@
           "link": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh"
         },
         {
+          "source": "Al Jazeera",
+          "title": "Who is Catherine Pollard, the interim UN chief, and what happens next?",
+          "link": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next?traffic_source=rss"
+        },
+        {
           "source": "France 24",
           "title": "UN Security Council picks interim chief",
           "link": "https://www.france24.com/en/un-security-council-picks-interim-chief"
@@ -68,74 +118,84 @@
           "link": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general"
         },
         {
-          "source": "Reuters",
-          "title": "UN Security Council recommends insider for caretaker leader after deadlock",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaTBELUZON29EajlKdjlrMkxwY3AtVkstOGZ0dWRuMWZfaFkwQWkyejMySndVVGxLSDJZc3FNYXpIb093M3JBUGYwU1BzTVJzdk90ZjFYMHhIUlRYQ09qZDFhbExiYVRZNFExcWFwR1U5R3hZWEU2LVdhLUpzNFhFZThlSUZ6U0dLdTFmVG5Jd1AtZGdZUmJ1M3ZEbjA0Uzc2RUpGMWxvbDRFMF9PR1Y0WHVTTVVydU15Y0E?oc=5"
+          "source": "The Hindu",
+          "title": "Who is Catherine Pollard, the UN’s interim chief?",
+          "link": "https://www.thehindu.com/videos/who-is-catherine-pollard-the-uns-interim-chief/article71844122.ece"
         },
         {
-          "source": "AP",
-          "title": "Security Council recommends senior UN official Catherine Pollard as caretaker secretary-general",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYzRqUTZMNWRDcGViNVBYS0xhMDhuc3RKYWJyTTFYNHdBTVBsMHItb2RDZGFMelJZZ2FwNENFMDRxZHhZdmx6RW9KdGVVYWdOUGNGWWV6a1lyd21FVGdaLWtNLW05N0xyMndYOVUzZkxVNHNQSWgzNjFCRFZQbUZKdl9HTzdxYzA3UUs4Z3FicEJPd2ZzdXc2aUk1di1IcE5ZdkdVaWRnUFVQSVBFenRVQ1I4dG1JWGpn?oc=5"
+          "source": "Foreign Policy",
+          "title": "What Happens If the U.N. Doesn’t Pick a Secretary-General?",
+          "link": "https://foreignpolicy.com/2026/12/18/un-secretary-general-race-deadlock-vote-guterres-successor/"
         }
       ]
     },
     {
-      "key": "israel-us-diplomacy-eisenkot",
-      "headline": "Israeli Prime Minister Eisenkot Meets Trump in Florida Amid Regional Tensions",
-      "region": "Middle East",
-      "theme": "Diplomacy & summits",
-      "summary": "Israeli Prime Minister Gadi Eisenkot has travelled to Florida for his first overseas meeting with US President Donald Trump, seeking to reset bilateral ties strained during Benjamin Netanyahu's tenure. The talks cover regional security, including Gaza and Iran, as Eisenkot faces intense domestic political pressure and rising street violence. Meanwhile, Netanyahu has publicly called for the collapse of Eisenkot's government.",
-      "coverage_note": "Middle Eastern outlets emphasize domestic Israeli political instability and opposition infighting, while international wires focus on the strategic reset of US-Israel relations under the new prime minister.",
+      "key": "us-cuba-military-tensions",
+      "headline": "US military buildup near Cuba sparks fears of surprise strike",
+      "region": "US",
+      "theme": "Conflict & security",
+      "summary": "The United States has sent hundreds of troops for training and stepped up military drills near Guantánamo Bay alongside fresh sanctions, prompting alarm in Havana and warnings from regional experts. US lawmakers have cautioned that aggressive military posture or intervention against Cuba could precipitate a disastrous and costly conflict.",
+      "coverage_note": "",
       "image": {
-        "url": "https://s.france24.com/media/display/215ec0e0-fde8-11f1-9ea2-93f4f5b28d02/w:1024/p:16x9/EN-20261222-090659-090855-CS.jpg",
+        "url": "https://s.france24.com/media/display/50e6d25a-fdb9-11f1-bf5c-dda51d11c6f2/w:1024/p:16x9/e4c2c5d86fa3a7b113df7b995de7a24e5143b3a8.jpg",
         "credit": "France 24",
-        "link": "https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida"
+        "link": "https://www.france24.com/en/africa/20261222-like-a-bad-film-latin-americans-deported-by-trump-to-the-car-rage-at-plight"
       },
       "sources": [
         {
+          "source": "Guardian World",
+          "title": "Escalating US threats against Cuba raise fears of surprise attack",
+          "link": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump"
+        },
+        {
           "source": "France 24",
-          "title": "Gadi Eisenkot to meet with Trump in Florida",
-          "link": "https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida"
-        },
-        {
-          "source": "The Hindu",
-          "title": "Trump, Israel's Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
-          "link": "https://www.thehindu.com/news/international/trump-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/article71844008.ece"
-        },
-        {
-          "source": "Reuters",
-          "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5"
+          "title": "'Like a bad film': Latin Americans deported by Trump to the CAR rage at plight",
+          "link": "https://www.france24.com/en/africa/20261222-like-a-bad-film-latin-americans-deported-by-trump-to-the-car-rage-at-plight"
         },
         {
           "source": "AP",
-          "title": "Israel's new prime minister discusses Gaza peace plan before trip to US for a meeting with Trump",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObWdlWExxUFdDbWp4Z2tJMmw3eW4zbmF6SjFlNGRwY2V4Z3MxYjRyeldhMGpzUGNVX2RUMVZLckp6ZUZ6ZmV2UkJ2ZVBKN3AxSjhpY2xLQ3lNLTg4X1NDVjBtMFBXWjRjcGQ1b2E2M1AxOW94RThvVXpHTlJsVGtMa3hvY0hJSnZqd1JQV0I0UEhZYmxBcHF0S0tPTkd5ekI0V0RwZ1Rn?oc=5"
+          "title": "US plans to send more military personnel to Guantanamo Bay as questions swirl about Cuba",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVFMtUW15VWZtMGk0RzhHX2pYUS16WXYxck5JRXR0YUxFeGttcVJySTI1ampPZ29lQWZRbG5tREpISVFtWXkxb3otRGRvdkFsd1BubXN4d2NSczhrVnBrUG9iWUczbVZ0MjlrYW1IOW9UOUVYUkc3U0RZZ1M4dGVPZUFGVG13LTVaZVRHRmE5UFdjMnl4T0gwSkxtd0lLckE?oc=5"
+        },
+        {
+          "source": "BBC Latin America",
+          "title": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
+          "link": "https://www.bbc.co.uk/news/articles/ckddd7d41nljo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Reuters LatAm",
+          "title": "US military holds drills near Guantanamo Bay in Cuba as tension rises",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd3J5cTRUcml1QkV2NHN3UGprYkNRVXVNcG9Zd2t5cVd3Nmw0Y01EdlFJRk9RSEM1SEg0Znc5ZnlHcWlrTFp0VHlIVHcySUsxa3J3dkp0MGxodFd3Q2NMajhHUGFoMmEtOWhXbmhMaFZTdmZOUWpIVTZyZjVyYzBJeHJnd0JBOUoteVhVRW9GcmFFR0Q4cmlTSS1nMm5UcjU1RDA3NlEwTFZSQ21obi00cHZwem8?oc=5"
         }
       ]
     },
     {
-      "key": "gulf-security-escalation-iran",
-      "headline": "Gulf States Face Missile Interceptions and Ship Strikes Amid Escalating Iran Conflict",
+      "key": "iraq-drone-strike-iran",
+      "headline": "Deadly drone strike in Iraq kills Iranians, drawing Tehran's fury",
       "region": "Middle East",
       "theme": "Conflict & security",
-      "summary": "Regional tensions have surged further as Kuwait intercepted incoming missiles and drones following reports that Iran's Revolutionary Guard Corps targeted a US Patriot missile defense system. Concurrently, maritime agencies reported multiple vessel strikes and explosions near the Strait of Hormuz, prompting concerns over critical energy infrastructure. Baghdad has also condemned a deadly drone strike in southern Iraq that killed several Iranian nationals.",
+      "summary": "A drone strike targeting a vehicle in southern Iraq has killed three Iranian nationals and an Iraqi, prompting fiery condemnations from Baghdad and Tehran. Iranian officials blamed the United States for the attack, while regional media reported separate missile and drone intercepts across Gulf airspace involving US defense systems.",
       "coverage_note": "",
       "image": {
-        "url": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/Iraq-Kataib-Hezbollah-AFP-2026.jpg.jpg?itok=6uZHiL9N",
-        "credit": "Middle East Eye",
-        "link": "https://www.middleeasteye.net/news/least-three-iranian-officials-killed-iraq-drone-strike-baghdad-slams-flagrant-violation"
+        "url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/22/e50970a8-66b2-4f4b-adfa-52eef0ac1436_f04ff845.jpg?itok=ghGXnDdx&v=1797925955",
+        "credit": "SCMP",
+        "link": "https://www.scmp.com/news/world/middle-east/article/3378980/deadly-drone-strike-iraq-sparks-calls-revenge-iran"
       },
       "sources": [
         {
           "source": "Al Jazeera",
-          "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
-          "link": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss"
+          "title": "Bodies of Iranians killed in drone strike arrive in Iran",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran?traffic_source=rss"
+        },
+        {
+          "source": "SCMP",
+          "title": "Deadly drone strike in Iraq sparks calls for revenge in Iran",
+          "link": "https://www.scmp.com/news/world/middle-east/article/3378980/deadly-drone-strike-iraq-sparks-calls-revenge-iran"
         },
         {
           "source": "Middle East Eye",
-          "title": "Two tankers explode in Hormuz, Iran says",
-          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-explode-hormuz-iran-says"
+          "title": "Revolutionary Guards, Iraq militia commander killed in Iraq attack, regional officials and Iranian media say",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/revolutionary-guards-iraq-militia-commander-killed-iraq-attack-regional"
         },
         {
           "source": "The Hindu",
@@ -150,126 +210,73 @@
       ]
     },
     {
-      "key": "ukraine-crimea-bridge-strikes",
-      "headline": "Ukrainian Strikes on Crimea Bridge Halt Rail Traffic as Frontline Fighting Continues",
+      "key": "armenia-geopolitical-referendums",
+      "headline": "Armenia proposes referendums on EU integration versus Russia",
       "region": "Europe",
-      "theme": "Conflict & security",
-      "summary": "Ukrainian attacks on Putin's strategic Crimean Bridge have suspended rail services across the crossing as engineers inspect the structure for damage. The strike marks the second major assault on the bridge in a month, underscoring ongoing asymmetric pressure by Kyiv. Meanwhile, heavy fighting persists along eastern frontlines, where Ukrainian commanders report minor territory gains amid severe attrition.",
-      "coverage_note": "",
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
-        "credit": "BBC World",
-        "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
-      },
-      "sources": [
-        {
-          "source": "BBC World",
-          "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-          "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "The Hindu",
-          "title": "Ukraine regains another 100 sq km on east front, senior commander says",
-          "link": "https://www.thehindu.com/news/international/ukraine-regains-another-100-sq-km-on-east-front-senior-commander-says/article71842338.ece"
-        },
-        {
-          "source": "Foreign Policy",
-          "title": "Ukraine Takes Down Putin’s Bridge",
-          "link": "https://foreignpolicy.com/2026/12/21/ukraine-russia-crimea-bridge-strikes-greenland-serbia-gaza/"
-        }
-      ]
-    },
-    {
-      "key": "sudan-humanitarian-crisis-drones",
-      "headline": "Deadly Drone Strikes Hit Darfur Market as UN Warns of Spread of Sudan Conflict",
-      "region": "Africa",
-      "theme": "Conflict & security",
-      "summary": "The UN Security Council has expressed alarm over the widening scope of the Sudanese civil war, heavily facilitated by the proliferation of drone warfare. The warnings follow a devastating drone strike on a crowded market and sports field in Nyala, South Darfur, which left at least 43 dead, including ten children. Humanitarian agencies report that community kitchens and local relief networks are near collapse under soaring food prices and blockaded aid access.",
-      "coverage_note": "",
-      "image": {
-        "url": "http://images.euronews.com/articles/stories/10/04/44/87/640x360_cmsv2_95a34e5c-a626-5968-8b5f-ed54e9bcacc5-10044487.jpg?1797918357",
-        "credit": "Africanews",
-        "link": "http://www.africanews.com/2026/12/22/un-security-council-concerned-about-spreading-conflict-in-sudan/"
-      },
-      "sources": [
-        {
-          "source": "Africanews",
-          "title": "UN Security Council concerned about spreading conflict in Sudan",
-          "link": "http://www.africanews.com/2026/12/22/un-security-council-concerned-about-spreading-conflict-in-sudan/"
-        },
-        {
-          "source": "AllAfrica",
-          "title": "Sudan: Sudan's People 'Cannot Afford Another Year of War', UN Deputy Relief Chief Tells Security Council",
-          "link": "https://allafrica.com/stories/202612220077.html"
-        }
-      ]
-    },
-    {
-      "key": "malaysia-political-instability",
-      "headline": "Malaysian Prime Minister Anwar Faces Cabinet Shakeup After Coalition Defections",
-      "region": "South & Southeast Asia",
       "theme": "Elections & government",
-      "summary": "Malaysian Prime Minister Anwar Ibrahim is navigating a political test after Barisan Nasional withdrew support from his unity government. Anwar has announced he will defer definitive decisions on his cabinet line-up pending formal resignation letters from coalition ministers, though analysts suggest he retains room to maneuver despite a tougher path toward securing a second term.",
+      "summary": "Armenian Prime Minister Nikol Pashinyan has proposed holding two referendums next year asking voters whether the country should pursue European Union membership or remain within Russia's economic and security orbit. The twin ballots could radically redefine the South Caucasus nation's post-Soviet geopolitical alignment.",
       "coverage_note": "",
       "image": {
-        "url": "https://dam.mediacorp.sg/image/upload/s--psGtcBpw--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2023/06/09/fdz_7044.jpg?itok=DYOBkzI1",
-        "credit": "CNA",
-        "link": "https://www.channelnewsasia.com/commentary/malaysia-anwar-government-umno-barisan-withdraw-6731781"
+        "url": "https://s.france24.com/media/display/dc05f518-fde7-11f1-9578-93f4f5b28d02/w:1024/p:16x9/2026-12-21T172603Z-655037480-RC2HCPAZ5YZ3-RTRMADP-3-RUSSIA-CIS.jpg",
+        "credit": "France 24",
+        "link": "https://www.france24.com/en/asia-pacific/20261222-the-eu-or-moscow-how-armenia-proposed-referendums-could-reshape-its-geopolitical-ties"
       },
       "sources": [
         {
-          "source": "CNA",
-          "title": "Commentary: Another dramatic change of government in Malaysia? Not so fast",
-          "link": "https://www.channelnewsasia.com/commentary/malaysia-anwar-government-umno-barisan-withdraw-6731781"
-        },
-        {
-          "source": "Nikkei Asia",
-          "title": "Malaysia's Anwar faces tougher path to 2nd term after ally's exit",
-          "link": "https://asia.nikkei.com/politics/malaysia-s-anwar-faces-tougher-path-to-2nd-term-after-ally-s-exit"
-        },
-        {
-          "source": "Reuters",
-          "title": "Explainer: Is Malaysia headed for an early election?",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNnpoV01JandBajZZdjRXMktvbHNNNHZXUGNDNUlnWXRrRi1FN1ZXdHB0djFLSEJJRVF2NExBZVYya2lYZlM5WlVnR3JoejluNi11N2NOaW1VMlliWmhkTWlfc0h3ajlPcWNLR0pCVEhNRU9aLU1mSEYyeWFvVWlZVG5GLUlBX0hISGw2NUJUXzJweWpNWWc?oc=5"
+          "source": "France 24",
+          "title": "The EU or Moscow? How Armenia's proposed referendums could reshape its geopolitical ties",
+          "link": "https://www.france24.com/en/asia-pacific/20261222-the-eu-or-moscow-how-armenia-proposed-referendums-could-reshape-its-geopolitical-ties"
         }
       ]
     },
     {
-      "key": "australia-cyber-attacks-surge",
-      "headline": "Australia Reports Surge in Sophisticated Cyberattacks Affecting Public and Private Sectors",
-      "region": "East Asia",
-      "theme": "Other politics",
-      "summary": "Australian intelligence agencies have warned of a sharp 70 percent annual increase in sophisticated cyberattacks targeting local institutions and businesses, with nearly 100 organisations hit in recent weeks. Prime Minister Anthony Albanese has pledged enhanced consumer and supply chain protections. State-level leaks, including a data breach affecting 30,000 people via Queensland Health, have further raised national security anxieties.",
+      "key": "chile-anglo-american-spill",
+      "headline": "Anglo American halts operations after toxic spill in Chile",
+      "region": "Latin America",
+      "theme": "Trade & sanctions",
+      "summary": "Mining giant Anglo American has suspended discharges from its Los Bronces copper mine into Chile's San Francisco estuary after a toxic spill created an environmental crisis. Chilean authorities and the nation's president have demanded exemplary sanctions against the company as cleanup and containment efforts continue.",
       "coverage_note": "",
-      "image": {
-        "url": "https://s.france24.com/media/display/1cc0885a-449f-11f1-9950-005056a90284/w:1024/p:16x9/2026-04-29T093535Z-973353287-RC2WYKAYW4I4-RTRMADP-3-EUROPE-BANKS-MYTHOS.jpg",
-        "credit": "France 24",
-        "link": "https://www.france24.com/en/australia/20261222-australia-warns-of-growing-cyberattack-threat-and-increasingly-sophisticated-tactics"
-      },
+      "image": null,
       "sources": [
         {
           "source": "Guardian World",
-          "title": "Hack involving Queensland Health affects 30,000 people as cyber-attacks in Australia surge 70% in a year",
-          "link": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns"
+          "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
+          "link": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile"
         },
+        {
+          "source": "Reuters LatAm",
+          "title": "Anglo American halts discharges from Los Bronces mine into Chile's San Francisco estuary",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQWNSaWlTNU1SZl9PeVdnME5JRExDYkpqSnhZWmhTNV9mb3VqZWdHUzJ0d3E5SVljZlN2QzJJRjh3RllHMXZYN1o0c3hjTm82QUc3OWx2NVlwV00tVzNXbkR6NEFFMDhkMEt0YU5RNE9WYURfam5Ba1FUVVcyT2x3U0xmbjNtSE5uLW81bllqLXpLalFDU2hMLU9tbWFsbktpbjJWVEk0THFlWUFtV2JQdmFFTmhTYzhJUVpuVlNfQWUtcDB3NktMOXBQQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "sudan-famine-warnings",
+      "headline": "UN warns of imminent famine in South Sudan as crisis deepens",
+      "region": "Africa",
+      "theme": "Conflict & security",
+      "summary": "UN-backed food security experts have warned that famine is projected to take hold in three largely opposition-held counties of South Sudan's Jonglei State by March. Ongoing conflict, restricted humanitarian access, and severe funding shortages have exacerbated food insecurity across the wider region.",
+      "coverage_note": "",
+      "image": null,
+      "sources": [
         {
           "source": "Al Jazeera",
-          "title": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
-          "link": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss"
+          "title": "Famine to hit several areas of South Sudan imminently, experts warn",
+          "link": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss"
         },
         {
-          "source": "France 24",
-          "title": "Australia warns of growing cyberattack threat and increasingly sophisticated tactics",
-          "link": "https://www.france24.com/en/australia/20261222-australia-warns-of-growing-cyberattack-threat-and-increasingly-sophisticated-tactics"
+          "source": "AllAfrica",
+          "title": "South Sudan: UN Food Agency Scales Up Efforts to Prevent Famine in South Sudan",
+          "link": "https://allafrica.com/stories/202612220096.html"
         }
       ]
     },
     {
       "key": "nigeria-border-closure-migrants",
-      "headline": "Nigeria Closes Border Crossings Following Influx of Migrants Expelled from Niger",
+      "headline": "Nigeria shuts border crossings following migrant influx from Niger",
       "region": "Africa",
       "theme": "Conflict & security",
-      "summary": "Nigerian authorities have shut border crossings following a large influx of Arab migrants who were expelled from Niger. Government officials stated the closure is a preventative security measure to counter attempts by terrorist and criminal elements in the Lake Chad basin to exploit the displacement. Meanwhile, Abuja is engaged in talks with Chad regarding the relocation of thousands of affected migrants.",
+      "summary": "Nigeria has shut key border crossings and entered talks with Chad regarding the relocation of nearly 13,000 Arab migrants. Authorities stated that security intelligence indicated criminal and terrorist elements in the Lake Chad axis were attempting to exploit the migration influx.",
       "coverage_note": "",
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/584a/live/4acc3850-fde2-11f1-b2ba-512104b4ad08.jpg",
@@ -290,27 +297,42 @@
       ]
     },
     {
-      "key": "greenland-us-seizure-fears",
-      "headline": "Greenland Premier Reveals Contingency Plan Over Fears of US Military Capture",
-      "region": "Europe",
-      "theme": "Diplomacy & summits",
-      "summary": "Greenlandic Prime Minister Jens-Frederik Nielsen disclosed that his government drafted an emergency contingency plan in case of a US military seizure. The precaution was prompted by rising US geopolitical interest in the Arctic territory and fears inspired by the abrupt US capture of Venezuela's leader, highlighting acute unease among smaller autonomous regions regarding great power intervention.",
+      "key": "japan-defense-overhaul",
+      "headline": "Japan advances major defense overhaul and arms export goals",
+      "region": "East Asia",
+      "theme": "Conflict & security",
+      "summary": "Japan is pressing ahead with a massive multi-billion-dollar defense modernization effort, including plans to expand arms exports significantly over the coming decade. Reports indicate Tokyo is restructuring its naval fleet and investing heavily in advanced surveillance and countermeasure capabilities to address regional security challenges.",
       "coverage_note": "",
       "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/35cc/live/78cb51f0-fdd8-11f1-b462-6bbda1ac84cb.jpg",
-        "credit": "BBC World",
-        "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss"
+        "url": "https://dam.mediacorp.sg/image/upload/s--Z3h8oSg1--/c_crop,h_449,w_799,x_1,y_49/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-22T082000Z_2_LYNXMPEMBL0HJ_RTROPTP_3_JAPAN-DEFENCE-NAVY.JPG?itok=oOVd3_zW",
+        "credit": "CNA",
+        "link": "https://www.channelnewsasia.com/east-asia/japan-self-defence-force-navy-ship-numbers-shrink-drones-fill-gap-6731646"
       },
       "sources": [
         {
-          "source": "BBC World",
-          "title": "Greenland's PM says plan made in case he was seized by US",
-          "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss"
+          "source": "Al Jazeera",
+          "title": "Is Japan’s $410bn defence overhaul aimed at countering China?",
+          "link": "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china?traffic_source=rss"
         },
         {
-          "source": "Reuters",
-          "title": "Greenland's leader says he feared US military capture amid Trump interest",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMVp1YVFmYW5pTmw4UHp6eDFBT1dPdXFvSTR4VUpSeVBXSnNEUEtYX2lPWnFaWGJONkdVQ2x0T3FTVE5MdGZ5NU9KVGlSZldYelRWUndzd2VWSzRvY0RkWkEtY1h2bTY1MUlrOURSY3gwTVpkdWtZTjlmZF9NSlVUdmtiLWpsNDM3VkFFTUR4RVlVTjhqX3QxTkQ1VWxsU2NFRjM2UnZyTFd5dVRCN2JhNjZueE1vek04ZnM2YWo4Y2M?oc=5"
+          "source": "CNA",
+          "title": "Japan's navy is set to shrink. Can drones fill the gap?",
+          "link": "https://www.channelnewsasia.com/east-asia/japan-self-defence-force-navy-ship-numbers-shrink-drones-fill-gap-6731646"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "Japan to launch satellite to monitor Chinese, Russian 'killer satellites'",
+          "link": "https://asia.nikkei.com/politics/defense/japan-to-launch-satellite-to-monitor-chinese-russian-killer-satellites"
+        },
+        {
+          "source": "SCMP",
+          "title": "Japan eyes 18-fold increase in arms exports, further straining ties with China",
+          "link": "https://www.scmp.com/news/china/military/article/3378966/japan-eyes-18-fold-increase-arms-exports-further-straining-ties-china"
+        },
+        {
+          "source": "Foreign Policy",
+          "title": "Is Japan Still a Pacifist Nation?",
+          "link": "https://foreignpolicy.com/2026/12/18/japan-national-security-defense-strategy-military-spending-takaichi/"
         }
       ]
     }
@@ -320,32 +342,32 @@
       "source": "The Diplomat",
       "title": "What a China-US Strategic Stalemate Means for the World",
       "link": "https://thediplomat.com/2026/12/what-a-china-us-strategic-stalemate-means-for-the-world/",
-      "why": "Provides a comprehensive analytical framework for evaluating the current strategic stalemate between the US and China."
-    },
-    {
-      "source": "The Diplomat",
-      "title": "Missile Defense Lessons From the Iran War for the Pacific Theater",
-      "link": "https://thediplomat.com/2026/12/missile-defense-lessons-from-the-iran-war-for-the-pacific-theater/",
-      "why": "Examines critical vulnerabilities in modern missile defense and early warning architectures exposed by recent Middle East conflicts."
+      "why": "Provides a clear strategic perspective on how the ongoing US-China rivalry is settling into a protracted stalemate."
     },
     {
       "source": "Foreign Policy",
-      "title": "Is Japan Still a Pacifist Nation?",
-      "link": "https://foreignpolicy.com/2026/12/18/japan-national-security-defense-strategy-military-spending-takaichi/",
-      "why": "Offers an in-depth look at Japan's historic departure from traditional pacifism in response to shifting regional security threats."
+      "title": "Trump’s Spell Is Breaking Across Europe",
+      "link": "https://foreignpolicy.com/2026/12/22/trump-europe-ukraine-russia-leverage-war-nato-lame-duck/",
+      "why": "Offers an insightful analysis of how European capitals are navigating shifting leverage dynamics with Washington."
     },
     {
       "source": "The Diplomat",
       "title": "The Anti-corruption Weapon Behind Sara Duterte’s Downfall",
       "link": "https://thediplomat.com/2026/12/the-anti-corruption-weapon-behind-sara-dutertes-downfall/",
-      "why": "Explains the complex domestic political fallout and anti-corruption dynamics surrounding Sara Duterte's downfall in the Philippines."
+      "why": "Breaks down the anti-corruption mechanisms shaping the current political landscape and the downfall of Sara Duterte in the Philippines."
+    },
+    {
+      "source": "The Diplomat",
+      "title": "Uzbekistan’s Nuclear Gamble: Money, Water, and Geopolitics",
+      "link": "https://thediplomat.com/2026/12/uzbekistans-nuclear-gamble-money-water-and-geopolitics/",
+      "why": "Examines the financial, technological, and geopolitical compromises behind Uzbekistan's high-stakes nuclear energy pivot."
     }
   ],
   "warnings": [],
   "usage": {
     "model": "gemini-3.5-flash-lite",
-    "input_tokens": 18489,
-    "output_tokens": 2273,
+    "input_tokens": 19486,
+    "output_tokens": 1944,
     "thinking_tokens": null
   }
 }
