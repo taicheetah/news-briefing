@@ -7,7 +7,7 @@
     {
       "key": "us-china-chip-export-controls",
       "headline": "US Congress Passes Strict AI Chip Export Controls as China and EU Criticise Move",
-      "region": "US politics & foreign policy",
+      "region": "US",
       "theme": "Trade & sanctions",
       "summary": "The US Congress has unanimously passed sweeping legislation to tighten controls on advanced semiconductor chip exports to China, following an artificial intelligence scandal involving Nvidia. Beijing's Commerce Ministry denounced the restrictions as egregious and vowed countermeasures, while the European Commission also expressed regret over the measure. As Chinese tech firms like ByteDance, Alibaba, and Tencent reportedly pivot to commitments with Intel, Asian markets have reacted with tech stock slumps.",
       "coverage_note": "Asian outlets emphasize the immediate market shock and supply chain shifts, while European coverage highlights the European Commission's diplomatic regret over the collateral impact on trade.",
@@ -152,7 +152,7 @@
     {
       "key": "ukraine-crimea-bridge-strikes",
       "headline": "Ukrainian Strikes on Crimea Bridge Halt Rail Traffic as Frontline Fighting Continues",
-      "region": "Europe & Russia/Ukraine",
+      "region": "Europe",
       "theme": "Conflict & security",
       "summary": "Ukrainian attacks on Putin's strategic Crimean Bridge have suspended rail services across the crossing as engineers inspect the structure for damage. The strike marks the second major assault on the bridge in a month, underscoring ongoing asymmetric pressure by Kyiv. Meanwhile, heavy fighting persists along eastern frontlines, where Ukrainian commanders report minor territory gains amid severe attrition.",
       "coverage_note": "",
@@ -292,7 +292,7 @@
     {
       "key": "greenland-us-seizure-fears",
       "headline": "Greenland Premier Reveals Contingency Plan Over Fears of US Military Capture",
-      "region": "Europe & Russia/Ukraine",
+      "region": "Europe",
       "theme": "Diplomacy & summits",
       "summary": "Greenlandic Prime Minister Jens-Frederik Nielsen disclosed that his government drafted an emergency contingency plan in case of a US military seizure. The precaution was prompted by rising US geopolitical interest in the Arctic territory and fears inspired by the abrupt US capture of Venezuela's leader, highlighting acute unease among smaller autonomous regions regarding great power intervention.",
       "coverage_note": "",

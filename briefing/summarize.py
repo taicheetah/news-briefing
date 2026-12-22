@@ -18,11 +18,12 @@ from .fetch import Article
 
 Region = Literal[
     "East Asia",
-    "US politics & foreign policy",
-    "Europe & Russia/Ukraine",
+    "US",
+    "Europe",
     "Middle East",
     "Africa",
     "South & Southeast Asia",
+    "Latin America",
     "Global / other",
 ]
 Theme = Literal[
@@ -59,10 +60,15 @@ SYSTEM_PROMPT = """\
 You write a personal daily briefing on global politics for a single reader.
 You are given a numbered list of articles collected from RSS feeds (headline plus a short snippet) and a list of stories from recent days.
 
-Choose the 8-12 most significant stories of the last day. Keep the selection balanced across East Asia, US politics and foreign policy, Europe and Russia/Ukraine, the Middle East and Africa, and across conflict and security, elections and government, diplomacy and summits, and trade and sanctions. Do not force a region or theme that has no real news that day. Skip sport, entertainment, lifestyle, ordinary crime and purely corporate news unless it has a clear political or geopolitical dimension.
+Choose the 8-12 most significant stories of the last day, in two tiers:
+- Priority regions: the US (domestic politics and foreign policy), Europe (including Russia and Ukraine), East Asia and the Middle East. About two thirds of the stories (about 8 of 12) must come from these four, and each of them should get at least one story whenever it has real news that day.
+- Other regions: Africa, South & Southeast Asia, Latin America, and global stories (the UN, multilateral bodies, cross-regional events). Use at most about a third of the stories (up to 4) for these, and only for major events. Never fill these slots with minor stories just to reach a count.
+If you write fewer than 12 stories, keep the same two-thirds proportion.
+Across all stories, also keep a mix of themes: conflict and security, elections and government, diplomacy and summits, and trade and sanctions. Do not force a region or theme that has no real news that day. Skip sport, entertainment, lifestyle, ordinary crime and purely corporate news unless it has a clear political or geopolitical dimension.
 
 Rules:
-- region is where the main political action or decision happens. A US government decision or US domestic politics belongs under 'US politics & foreign policy' even when another country reacts to it.
+- region is where the main political action or decision happens. A US government decision or US domestic politics belongs under 'US' even when another country reacts to it.
+- US-Asia stories: use 'East Asia' when the story is mainly about China, Taiwan, Japan or the Koreas (their policies, military moves, markets, reactions or the Taiwan Strait), even when the US is involved. Use 'US' when the main action is a US government decision or US domestic politics.
 - You only see headlines and short snippets, never full articles. Write only what the supplied text supports. Do not add facts from memory about today's events, and say so in the summary ("reports indicate", "details are limited") when the text is thin. Background that explains why something matters is fine if you are confident of it.
 - Merge articles about the same event into one story, and cite every article you used in article_ids. Prefer stories covered by several outlets, and cite sources from different countries when available.
 - Write neutrally. Attribute contested claims to the source or party making them.

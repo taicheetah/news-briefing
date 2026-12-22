@@ -52,4 +52,8 @@ SOURCES = [
     {"name": "War on the Rocks", "url": "https://warontherocks.com/feed/", "country": "US", "kind": "analysis"},
     {"name": "Reuters", "url": "https://news.google.com/rss/search?q=site:reuters.com+world&hl=en-US&gl=US&ceid=US:en", "country": "UK", "kind": "wire", "strip_suffix": " - Reuters"},
     {"name": "AP", "url": "https://news.google.com/rss/search?q=site:apnews.com+world&hl=en-US&gl=US&ceid=US:en", "country": "US", "kind": "wire", "strip_suffix": " - AP News"},
+    # Latin America (no dedicated feed existed before)
+    {"name": "BBC Latin America", "url": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml", "country": "UK", "kind": "broadcaster"},
+    {"name": "MercoPress", "url": "https://en.mercopress.com/rss", "country": "Uruguay", "kind": "wire"},
+    {"name": "Reuters LatAm", "url": "https://news.google.com/rss/search?q=site%3Areuters.com+%28Brazil+OR+Mexico+OR+Argentina+OR+Venezuela+OR+Colombia+OR+Chile+OR+Peru+OR+Cuba+OR+Bolivia+OR+Ecuador+OR+Panama+OR+Haiti+OR+Guatemala+OR+Honduras+OR+Nicaragua+OR+Uruguay+OR+Paraguay%29+when%3A1d&hl=en-US&gl=US&ceid=US:en", "country": "UK", "kind": "wire", "strip_suffix": " - Reuters"},
 ]

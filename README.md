@@ -1,6 +1,6 @@
 # Daily Global Politics Briefing
 
-Fetches 19 RSS feeds each morning, has Gemini pick/cluster/summarize the day's
+Fetches 22 RSS feeds each morning, has Gemini pick/cluster/summarize the day's
 stories, and publishes a static site (today + archive + developing-story tracking).
 
 ## Run locally

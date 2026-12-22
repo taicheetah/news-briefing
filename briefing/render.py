@@ -8,16 +8,19 @@ from collections import defaultdict
 from html import escape
 from pathlib import Path
 
+from . import config
+
 SITE_NAME = "The Global Politics Briefing"
-TAGLINE = "World affairs, gathered from nineteen newsrooms"
+TAGLINE = f"World affairs, gathered from {len(config.SOURCES)} news sources"
 
 REGION_ORDER = [
     "East Asia",
-    "US politics & foreign policy",
-    "Europe & Russia/Ukraine",
+    "US",
+    "Europe",
     "Middle East",
     "Africa",
     "South & Southeast Asia",
+    "Latin America",
     "Global / other",
 ]
 
