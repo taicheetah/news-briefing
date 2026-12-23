@@ -1,0 +1,455 @@
+{
+  "date": "2026-12-24",
+  "date_long": "Thursday, 24 December 2026",
+  "generated_at": "2026-12-24T08:56:43+09:00",
+  "overview": "On Christmas Eve, a wave of lethal Russian strikes across Ukraine killed nearly twenty civilians just hours before a negotiated holiday ceasefire was set to take effect. In the Middle East, US President Donald Trump and Israeli Prime Minister Gadi Eisenkot indicated there are no immediate plans for military strikes against Iran, precipitating a drop in global oil prices. Washington and Beijing agreed to extend their bilateral trade truce for six months, even as disputes deepened over US chip export controls and Chinese critical mineral restrictions. Meanwhile, the United Nations swore in Catherine Pollard as interim leader amid a Security Council deadlock, and political confrontations escalated from Lebanon to Bangladesh.",
+  "stories": [
+    {
+      "key": "ukraine-russia-strikes-truce",
+      "headline": "Russian Barrage Kills Nearly 20 Across Ukraine Hours Ahead of Holiday Truce",
+      "region": "Europe",
+      "theme": "Conflict & security",
+      "summary": "Russian forces unleashed intense missile and drone attacks across Ukraine, killing at least 17 to 20 people and damaging civilian infrastructure and power grids in Kyiv and Zaporizhzhia. The assault took place only hours before the first of three negotiated holiday ceasefires was scheduled to take effect for 48 hours over Christmas. Strikes in the capital also damaged a Canadian diplomatic residential building and offices used by the Red Cross, prompting international condemnation. Both Moscow and Kyiv have warned they will retaliate immediately against any violations once the truce period begins.",
+      "coverage_note": "Early casualty figures varied slightly across outlets between 12 and 20 dead, with reports from Canadian and Ukrainian sources emphasizing damage to diplomatic and humanitarian facilities in Kyiv.",
+      "image": {
+        "url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/1847af0c-faae-40f9-8f05-108893d3100e_6769f47d.jpg?itok=g0JGB38R&v=1798043659",
+        "credit": "SCMP",
+        "link": "https://www.scmp.com/news/world/russia-central-asia/article/3379174/russian-attacks-kill-least-19-ukraine-hours-christmas-ceasefire"
+      },
+      "sources": [
+        {
+          "source": "Guardian World",
+          "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
+          "link": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+        },
+        {
+          "source": "SCMP",
+          "title": "Russian attacks kill at least 19 in Ukraine, hours before Christmas ceasefire",
+          "link": "https://www.scmp.com/news/world/russia-central-asia/article/3379174/russian-attacks-kill-least-19-ukraine-hours-christmas-ceasefire"
+        },
+        {
+          "source": "The Hindu",
+          "title": "Russian attacks kill 17 in Ukraine hours before Christmas truce",
+          "link": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-hours-before-christmas-truce/article71847954.ece"
+        },
+        {
+          "source": "BBC World",
+          "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+          "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
+          "link": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss"
+        },
+        {
+          "source": "France 24",
+          "title": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
+          "link": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes"
+        }
+      ]
+    },
+    {
+      "key": "israel-us-eisenkot-trump",
+      "headline": "Trump and Israeli PM Eisenkot Rule Out Immediate Military Strikes on Iran",
+      "region": "Middle East",
+      "theme": "Diplomacy & summits",
+      "summary": "Following a bilateral summit at Mar-a-Lago, US President Donald Trump announced that neither Washington nor Israel has immediate plans for further military action against Iran. Trump asserted that Tehran has been substantially weakened both economically and militarily, an announcement that helped push global crude oil prices down by around 3 percent. The meeting marked new Israeli Prime Minister Gadi Eisenkot's first face-to-face talks with Trump, aiming to reset bilateral relations following the departure of Benjamin Netanyahu. Observers are watching whether this posture signals a durable pause in regional escalation or a tactical deferral.",
+      "coverage_note": "Several reports highlighted Trump speaking of former prime minister Netanyahu in the past tense while simultaneously asserting he and Eisenkot share an identical outlook on Iran.",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "source": "BBC World",
+          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+          "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Guardian World",
+          "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+          "link": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran"
+        },
+        {
+          "source": "NPR World",
+          "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+          "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
+        },
+        {
+          "source": "France 24",
+          "title": "US President: \"No immediate plan\" for more stikres on Iran",
+          "link": "https://www.france24.com/en/us-president-no-immediate-plan-for-more-stikres-on-iran"
+        },
+        {
+          "source": "The Hindu",
+          "title": "Trump meets Israel’s PM Eisenkot, says they have ‘no immediate plan' for new military action against Iran",
+          "link": "https://www.thehindu.com/news/international/trump-meets-israel-pm-eisenkot-us/article71847520.ece"
+        },
+        {
+          "source": "Middle East Eye",
+          "title": "Eisenkot praises Trump's 'unwavering support' for Israel-US partnership",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-praises-trumps-unwavering-support-israel-us-partnership"
+        }
+      ]
+    },
+    {
+      "key": "us-china-chip-export-controls",
+      "headline": "US and China Extend Trade Truce as Tech Controls and Mineral Curbs Loom",
+      "region": "East Asia",
+      "theme": "Trade & sanctions",
+      "summary": "Washington and Beijing have agreed to a six-month extension of their bilateral trade truce under the Busan Agreement, keeping it in effect through July 10, 2027. Despite the tariff reprieve, technological friction escalated as Beijing began considering sweeping export bans on critical rare earth minerals in retaliation against strict new US artificial intelligence chip legislation. In a related enforcement action, Chinese authorities imposed heavy fines on two Japanese corporate affiliates for unauthorized shipments of controlled minerals. The simultaneous moves demonstrate how strategic export controls continue to strain relations even as top-level tariff freezes are renewed.",
+      "coverage_note": "",
+      "image": {
+        "url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/24b5da41-547e-4975-9566-b0b0464182d9_f29f8b5f.jpg?itok=YT8vDL2G&v=1798069068",
+        "credit": "SCMP",
+        "link": "https://www.scmp.com/news/china/diplomacy/article/3379178/us-china-extend-busan-trade-truce-6-months-days-after-trump-xi-meeting"
+      },
+      "sources": [
+        {
+          "source": "SCMP",
+          "title": "US, China extend Busan trade truce for 6 months, days after Trump-Xi meeting",
+          "link": "https://www.scmp.com/news/china/diplomacy/article/3379178/us-china-extend-busan-trade-truce-6-months-days-after-trump-xi-meeting"
+        },
+        {
+          "source": "CNA",
+          "title": "US says China trade truce extended until Jul 10",
+          "link": "https://www.channelnewsasia.com/world/us-china-trade-truce-extended-jul-10-6734941"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "US-China trade truce extended 6 months to July 10, Bessent says",
+          "link": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-trade-truce-extended-6-months-to-july-10-bessent-says"
+        },
+        {
+          "source": "The Hindu",
+          "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
+          "link": "https://www.thehindu.com/news/international/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/article71850520.ece"
+        },
+        {
+          "source": "Guardian World",
+          "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+          "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+        },
+        {
+          "source": "Reuters",
+          "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "trump-red-cross-headquarters-deal",
+      "headline": "Trump Administration's $25M Sale of Historic Red Cross HQ Sparks Outcry",
+      "region": "US",
+      "theme": "Other politics",
+      "summary": "The Trump administration confirmed a deal to sell the historic American Red Cross headquarters in Washington to the Donald J. Trump Presidential Library Foundation for $25 million. Congressional Democrats and ethics groups strongly criticized the agreement, arguing that the prime real estate near the White House was sold at a steep discount to benefit the president's private foundation. Administration spokespeople defended the transaction, insisting that all statutory federal property disposal guidelines were strictly adhered to. Democratic lawmakers have vowed to scrutinize and potentially challenge the transfer before final execution.",
+      "coverage_note": "Coverage contrasts ethics groups and Democrats labeling the transaction an undervalued self-dealing arrangement against administration statements asserting full legal compliance.",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "source": "BBC World",
+          "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+          "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "Why are Democrats calling out Trump’s $25m Red Cross building deal?",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss"
+        },
+        {
+          "source": "Reuters",
+          "title": "Trump announces sale of Red Cross HQ in Washington to his presidential library foundation",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdkd5cU5felJqejViclphWlRCd3RjM3p4VG11TXZ6X2lMNU01bktQeWFKZ0paSDYwZHJGaWZvdnpJMG5hYWUxblpJQ19pekU5bTlPUHRUVkV0MHg1RjcwRTMybnZDRWJZMkhrbmdlN0plQ1NKRnJCSkNUdmhlWERXalZZMEx2WmZEWW1vM2p1bEIwdkgtMnJQelZ2dlJlek9vN2JZRy14bmx1aGQtTXZwWXUySHgxVUZaOFc4?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "us-somali-refugee-deportations-halted",
+      "headline": "Federal Judge Temporarily Blocks Trump Order to Deport Somali Refugees",
+      "region": "US",
+      "theme": "Other politics",
+      "summary": "A federal judge in Boston issued a temporary restraining order blocking the Trump administration from deporting more than 4,400 Somali nationals who had been lawfully admitted to the US as refugees. The Department of Homeland Security had instructed the refugees to self-deport by February 15 or face forcible removal. Immigrant rights organizations filed an emergency lawsuit contending the policy arbitrarily revokes protections granted under domestic and international refugee statutes. The court's injunction will pause enforcement into January while broader legal arguments against the directive are evaluated.",
+      "coverage_note": "",
+      "image": {
+        "url": "https://www.middleeasteye.net/sites/default/files/styles/crop_16_9/public/images-story/AFP__20261219__E2YW9UJ__v1__HighRes__UsPoliticsImmigration-2.jpg.jpg?itok=kymvoMvb",
+        "credit": "Middle East Eye",
+        "link": "https://www.middleeasteye.net/news/us-federal-judge-blocks-trump-attempt-deport-thousands-somali-refugees"
+      },
+      "sources": [
+        {
+          "source": "Guardian World",
+          "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+          "link": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump"
+        },
+        {
+          "source": "Middle East Eye",
+          "title": "US federal judge blocks Trump attempt to deport thousands of Somali refugees",
+          "link": "https://www.middleeasteye.net/news/us-federal-judge-blocks-trump-attempt-deport-thousands-somali-refugees"
+        },
+        {
+          "source": "Africanews",
+          "title": "Advocates file lawsuit against Trump plan to deport Somali refugees from US",
+          "link": "http://www.africanews.com/2026/12/23/advocates-file-lawsuit-against-trump-plan-to-deport-somali-refugees-from-us/"
+        },
+        {
+          "source": "AP",
+          "title": "Federal judge halts Trump administration’s plan to deport thousands of Somali refugees",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbTRtdTZmaEh2MEFaRUJ3NXMzYXFLZ3liNVdNQUVJUjVESXJob0IwVzVNZjA0akFFUUJlUnpUODBDUk9fdG5BOW1tTHR6ZmM2Rm5QdHdRLVY4ODhPY1BVTkZrWVlCWVRtb2xhQmduTHpFbW9oRGw1SV9MZXVLNTRvTlBGLXpES2RURHFsSXBiZmVzSmhGb09yWTMxaURBa1NaQ1E?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "lebanon-hezbollah-disarmament-protests",
+      "headline": "Hezbollah Demonstrators Block Beirut Airport Routes Over Disarmament Dispute",
+      "region": "Middle East",
+      "theme": "Conflict & security",
+      "summary": "Supporters of Hezbollah blocked key transit routes across Beirut, severely restricting road access to the capital's international airport during escalated anti-government demonstrations. The protests were ignited by Lebanese government efforts to advance the disarmament of the Iran-backed movement. The highway blockades and civil unrest have paralyzed central transportation corridors and increased sectarian friction within the capital. Observers are monitoring whether the Lebanese military will intervene to clear key infrastructure or if the cabinet will soften its disarmament initiatives.",
+      "coverage_note": "",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3344/live/25e24000-febb-11f1-b629-6b90790b66f4.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "source": "BBC World",
+          "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+          "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "France 24",
+          "title": "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
+          "link": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut"
+        },
+        {
+          "source": "Reuters",
+          "title": "Hezbollah steps up anti-government protests in Lebanon",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZjAwMTE2MlNheDJJYmc1U0hvdU1xc2V3aHlCcURDLWJ1WXY0VGFrMkV0UjFKZFZvS2R2QTNQMEw3MlRzQ2pfR2R5cy1SdndSNUhzZU9saHRRQ3YweFAzaW1DZjVyU0IxelktNWZHeVliS2w2SkRmYVFhVE9LZ3FuNHF6d1JuX0lpYkYtVUdoSV9nM1pHZ3NGc2oxZWhmZEl4dFJKZ3JRb3I?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "finland-airspace-drone-shootdown",
+      "headline": "Finland Intercepts and Shoots Down Flying Object Crossing Eastern Border",
+      "region": "Europe",
+      "theme": "Conflict & security",
+      "summary": "A Finnish fighter jet shot down an unidentified unmanned aerial object that crossed over the country's eastern border into national airspace. Defense Minister Antti Hakkanen stated that he authorized the interception over a secure area after the object posed potential airspace safety concerns. While defense officials confirmed the intrusion originated from the direction of the Russian border, they refrained from explicitly declaring where the device was launched. Authorities have opened an investigation and launched recovery operations to determine the object's origin and surveillance payload.",
+      "coverage_note": "",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4382/live/facc99a0-fee3-11f1-9f6b-0f12987c0a22.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "source": "BBC World",
+          "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+          "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "CNA",
+          "title": "Finland shoots down flying object in latest security scare",
+          "link": "https://www.channelnewsasia.com/world/finland-security-scare-flying-object-6734421"
+        },
+        {
+          "source": "SCMP",
+          "title": "Finland’s air force shoots down suspected drone in latest security incident",
+          "link": "https://www.scmp.com/news/world/europe/article/3379170/finlands-air-force-shoots-down-suspected-drone-latest-security-incident"
+        }
+      ]
+    },
+    {
+      "key": "jimmy-lai-hospitalization",
+      "headline": "Hospitalization of Jailed Hong Kong Mogul Jimmy Lai Draws International Concern",
+      "region": "East Asia",
+      "theme": "Other politics",
+      "summary": "Reports that imprisoned pro-democracy publisher Jimmy Lai was admitted to a hospital due to worsening health conditions have triggered fresh diplomatic appeals for his release. British lawmakers and international human rights advocates urged swift humanitarian intervention for the 79-year-old, who is serving a 20-year sentence under Hong Kong's Beijing-imposed national security law. The Chinese government dismissed the concern, warning foreign powers against exploiting Lai's health to interfere in domestic legal proceedings. Rights organizations continue to warn that prolonged detention poses severe risks to Lai's life.",
+      "coverage_note": "Western coverage centered on Lai's failing health and British diplomatic appeals, whereas Chinese state responses emphasized judicial sovereignty and warned against foreign meddling.",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2bba/live/9d419830-fe70-11f1-b712-a9927e494361.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "source": "BBC World",
+          "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+          "link": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Guardian World",
+          "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
+          "link": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "Jimmy Lai hospitalization reports put jailed Hong Kong mogul back in focus",
+          "link": "https://asia.nikkei.com/spotlight/hong-kong-security-law/jimmy-lai-hospitalization-reports-put-jailed-hong-kong-mogul-back-in-focus"
+        },
+        {
+          "source": "The Hindu",
+          "title": "China says foreign forces ‘exploiting’ hospitalised Jimmy Lai",
+          "link": "https://www.thehindu.com/news/international/china-says-foreign-forces-exploiting-hospitalised-jimmy-lai/article71850085.ece"
+        }
+      ]
+    },
+    {
+      "key": "un-interim-secretary-general",
+      "headline": "Catherine Pollard Sworn in as Interim UN Secretary-General Amid Stalemate",
+      "region": "Global / other",
+      "theme": "Diplomacy & summits",
+      "summary": "Guyanese diplomat Catherine Pollard was formally sworn in as caretaker United Nations Secretary-General following unanimous ratification by the General Assembly. Pollard will assume executive leadership from January 1 to February 28, 2027, filling the vacuum left by departing chief António Guterres. The emergency interim appointment became necessary after the UN Security Council remained paralyzed and unable to reach consensus on a permanent successor. The two-month caretaker window provides major powers additional time to negotiate a compromise candidate before the mandate expires.",
+      "coverage_note": "",
+      "image": {
+        "url": "https://s.france24.com/media/display/a366445c-ff12-11f1-b883-93f4f5b28d02/w:1024/p:16x9/AFP-20261223-E3BY8GV-v1-MidRes-UnDiplomacyInterimSecretaryGeneral.jpg",
+        "credit": "France 24",
+        "link": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general"
+      },
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
+          "link": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss"
+        },
+        {
+          "source": "France 24",
+          "title": "UN gives final approval to Catherine Pollard as caretaker secretary-general",
+          "link": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general"
+        },
+        {
+          "source": "The Hindu",
+          "title": "Catherine Pollard sworn in as UN interim leader",
+          "link": "https://www.thehindu.com/news/international/catherine-pollard-sworn-in-as-un-interim-leader/article71850516.ece"
+        }
+      ]
+    },
+    {
+      "key": "bangladesh-hasina-planned-return",
+      "headline": "Exiled Former Bangladesh PM Sheikh Hasina Vows to Return via Land Border",
+      "region": "South & Southeast Asia",
+      "theme": "Elections & government",
+      "summary": "Fugitive former Bangladeshi prime minister Sheikh Hasina announced plans to cross the land border from India back into Bangladesh, defying an outstanding domestic death sentence. Hasina fled to India in 2024 following deadly student-led demonstrations that toppled her government. Her announced return, alongside travel plans by former cabinet ministers, has triggered street clashes and heightened civil unrest across the country. The interim authorities in Dhaka maintain that Hasina will face immediate custody upon arrival, setting up a volatile legal and political confrontation.",
+      "coverage_note": "",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e950/live/5292eb70-fe13-11f1-946f-6352b676968a.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "source": "BBC World",
+          "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+          "link": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "France 24",
+          "title": "‘He drew a machete’: Rising tensions in Bangladesh more than 2 years after revolution",
+          "link": "https://www.france24.com/en/asia-pacific/20261223-he-drew-a-machete-rising-tensions-in-bangladesh-more-than-2-years-after-revolution"
+        },
+        {
+          "source": "SCMP",
+          "title": "Ex-PM Hasina to return to Bangladesh on Saturday, aide says",
+          "link": "https://www.scmp.com/news/asia/south-asia/article/3379177/ex-pm-hasina-return-bangladesh-saturday-aide-says"
+        },
+        {
+          "source": "The Hindu",
+          "title": "Bangladesh ex-Minister books flight home despite death sentence",
+          "link": "https://www.thehindu.com/news/international/bangladesh-ex-minister-books-flight-home-despite-death-sentence/article71850210.ece"
+        },
+        {
+          "source": "Reuters",
+          "title": "Bangladesh ex-PM Hasina to return home after two years in exile, AFP reports",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3k3ampaRmFQX1gxN1N2M0Q2cjNNRldGNVpFaXlpTDUtQVNfWFZLQ1NoY1NqbFZ6WlJpQkJWQUZ2NU9nVjAxbjhjSU1HNVJBVmRidUVPTmlUbklJQjhnVmNHUXJMeDRnY1I0ejczYVJad0owU255V1k2eGZHR2lxbF9lZnVrNnhwWG1EbjZFbFd6T2JoLS04N2Y2R25wbVN1RExqQmJiSHBsT3FvdTZuekVaeXpISWRMOXlnVlJMU1dWdw?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "chile-anglo-american-spill",
+      "headline": "Chile Files Criminal Charges Against Anglo American Over Mapocho River Spill",
+      "region": "Latin America",
+      "theme": "Other politics",
+      "summary": "Chilean prosecutors initiated criminal proceedings against executives of mining giant Anglo American following a major toxic chemical spill from its Los Bronces copper mine into the Mapocho River. Santiago Governor Claudio Orrego publicly demanded that the firm's operating license be permanently revoked, describing the event as one of Chile's worst environmental catastrophes. The mining company's chief executive was summoned before prosecutors as production remained halted by government order. The case tests regulatory enforcement against multinational extractors as local authorities inspect downstream drinking water networks.",
+      "coverage_note": "",
+      "image": null,
+      "sources": [
+        {
+          "source": "Guardian World",
+          "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
+          "link": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "Chile shuts down major copper mine amid environmental contamination crisis",
+          "link": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss"
+        },
+        {
+          "source": "AP",
+          "title": "What to know about the toxic spills in Chile’s Mapocho River",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOam9sbW5kUVNwZEtoQ2RVSk50VVhYQzZBcWdJZXM1dW5QT1EwR3BGV2VHUlpWQ0VVWkZlQ0FUbTV4Y3NzWl9paXNXbnVHaVVWY1lvQ3ppUGJSdExOcWhTcE5LTldKelI3VHVWOWZUNWtramt6Q3hmcnVIOFdGMDZzaHBkdzBielEyaGZqSXpuU1RBNFJqa0t0WmdzRnZTdWZDS1RpNGp0NFhBT1dQaDhv?oc=5"
+        },
+        {
+          "source": "Reuters LatAm",
+          "title": "Anglo American CEO appears before prosecutors over Los Bronces mine spill",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeVJFY3F1UG82Mm1HOFhEUUNOdE1Wd1RjLUFrX3Y1ZHd2NzFncU5rcjI0TF9xN2drUGlTQjJkbjE2REJ4TlBPMjlGanJKaVpJRVJwck1sNlFVdU5UaENyZm9pNGdpZG5nLW5zRjJkVHBWRVM5MnZvRjZkR2g3dDRsWGZvY0hEdHdTOWdxT2dsalVFUXVtMUlkQno4V012dmpiTmc?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "nigeria-border-closure-migrants",
+      "headline": "Lake Chad Governors Meet as Over 27,000 Expelled Migrants Enter Nigeria",
+      "region": "Africa",
+      "theme": "Other politics",
+      "summary": "Regional leaders in northern Nigeria convened an emergency session as the number of expelled Mahamid Arab nomads entering from neighboring Niger surged past 27,000 individuals across 3,500 households. The mass displacement has overwhelmed border communities in Yobe State and intensified pressure following Nigeria's decision to close several northern border crossings. Regional authorities are coordinating emergency humanitarian shelter while attempting to prevent local resource friction. Officials warned that unmanaged displacement risks inflaming pastoralist conflicts and border security vulnerabilities.",
+      "coverage_note": "",
+      "image": null,
+      "sources": [
+        {
+          "source": "AllAfrica",
+          "title": "Chad: Yobe - Lake Chad Govs Meet As Expelled Migrants Reach 27,800",
+          "link": "https://allafrica.com/stories/202612230303.html"
+        }
+      ]
+    }
+  ],
+  "reading_list": [
+    {
+      "source": "DW",
+      "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+      "link": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
+      "why": "Provides an insightful evaluation of whether temporary holiday ceasefires between Russia and Ukraine offer any realistic diplomatic pathway toward an extended armistice."
+    },
+    {
+      "source": "Foreign Policy",
+      "title": "Is the Juice Worth the Squeeze With Export Controls?",
+      "link": "https://foreignpolicy.com/2026/12/23/chips-ai-exports-trump-act-semiconductor/",
+      "why": "Examines the geopolitical risks and economic blowback facing the United States as aggressive semiconductor restrictions trigger retaliatory threats over critical supply chains."
+    },
+    {
+      "source": "The Diplomat",
+      "title": "Fear and Loathing in New Bangladesh",
+      "link": "https://thediplomat.com/2026/12/fear-and-loathing-in-new-bangladesh/",
+      "why": "Offers essential political context on Bangladesh's fragile post-revolutionary transition and the acute risks posed by Sheikh Hasina's vowed return."
+    },
+    {
+      "source": "War on the Rocks",
+      "title": "Key Challenges for U.S. Defense and Security Policy in 2027",
+      "link": "https://warontherocks.com/key-challenges-for-u-s-defense-and-security-policy-in-2027/",
+      "why": "Analyzes the most critical internal institutional and strategic defense vulnerabilities facing US foreign policy heading into 2027."
+    }
+  ],
+  "warnings": [
+    "Crisis Group: no articles in the last 96h"
+  ],
+  "usage": {
+    "model": "gemini-3.8-flash",
+    "input_tokens": 20622,
+    "output_tokens": 2985,
+    "thinking_tokens": 8153
+  }
+}
