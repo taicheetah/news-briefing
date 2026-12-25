@@ -1,0 +1,459 @@
+{
+  "date": "2026-12-26",
+  "date_long": "Saturday, 26 December 2026",
+  "generated_at": "2026-12-26T08:41:01+09:00",
+  "overview": "A fragile, US-brokered Christmas truce between Russia and Ukraine collapsed as fresh missile strikes struck Kyiv, while Finland confirmed shooting down a suspected Russian cruise missile near its border. In Washington, President Donald Trump pledged to sign landmark AI chip export curbs despite severe Chinese retaliation threats and revealed he is weighing military action against Cuba within weeks. Middle Eastern friction escalated after an Iraqi militia claimed a drone strike on a US base in Kuwait and Iran threatened regional AI infrastructure, while South Asia braced for violent protests over the imminent return of ousted Bangladeshi leader Sheikh Hasina.",
+  "stories": [
+    {
+      "key": "ukraine-russia-strikes-truce",
+      "headline": "Russian missile strikes hit Kyiv as 48-hour Christmas truce expires",
+      "region": "Europe",
+      "theme": "Conflict & security",
+      "summary": "A 48-hour US-brokered Christmas truce between Russia and Ukraine concluded on Friday evening, immediately followed by Russian missile barrages targeting Kyiv that prompted citywide shelter warnings. While both sides refrained from major strategic offensives during the holiday pause, thousands of tactical front-line breaches were reported, with Ukraine documenting roughly 4,000 kamikaze drone attacks and Russia alleging thousands of violations by Kyiv. Moscow rejected calls from European and Ukrainian leaders to extend the ceasefire. Observers are now watching whether two additional pauses proposed for the holiday season can realistically hold amid renewed strikes.",
+      "coverage_note": "US military reports emphasized that no major long-range attacks occurred during the truce, whereas Ukrainian and Russian coverage focused on thousands of tactical infractions and casualties along the contact line.",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "source": "BBC World",
+          "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+          "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Guardian World",
+          "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+          "link": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss"
+        },
+        {
+          "source": "France 24",
+          "title": "Kyiv, Moscow trade blame over ceasefire violations",
+          "link": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations"
+        },
+        {
+          "source": "CNA",
+          "title": "Russian missiles target Kyiv after Christmas truce ends",
+          "link": "https://www.channelnewsasia.com/world/russian-missile-kyiv-christmas-truce-ends-6737251"
+        },
+        {
+          "source": "The Hindu",
+          "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+          "link": "https://www.thehindu.com/news/international/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/article71856294.ece"
+        }
+      ]
+    },
+    {
+      "key": "finland-airspace-drone-shootdown",
+      "headline": "Finland confirms downed aerial object was armed Russian cruise missile",
+      "region": "Europe",
+      "theme": "Conflict & security",
+      "summary": "Finnish President Alexander Stubb announced that an aerial object intercepted and shot down by Finnish fighter jets over its eastern border was highly likely an armed Russian cruise missile. Stubb emphasized there is no evidence Finland was deliberately targeted, but warned that the border violation created severe risks of unintended military escalation. Helsinki formally summoned the Russian ambassador and reported a subsequent airspace violation, while NATO's secretary general pledged to bolster defense posture along the alliance's eastern flank. European defense ministries are assessing whether the incursion was navigational error or an intentional probe of Nordic air defenses.",
+      "coverage_note": "Finnish leadership carefully downplayed intent by stressing the lack of evidence of a targeted attack, while NATO communiques placed greater emphasis on collective deterrence and reinforcing eastern flank security.",
+      "image": {
+        "url": "https://s.france24.com/media/display/b1a2b9b8-0068-11f2-beaa-216aed18483f/w:1024/p:16x9/AP26357548306738.jpg",
+        "credit": "France 24",
+        "link": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace"
+      },
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Finland says it likely shot down an armed Russian cruise missile",
+          "link": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss"
+        },
+        {
+          "source": "Guardian World",
+          "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+          "link": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
+        },
+        {
+          "source": "France 24",
+          "title": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
+          "link": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace"
+        },
+        {
+          "source": "CNA",
+          "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+          "link": "https://www.channelnewsasia.com/world/finland-russian-cruise-missile-airspace-violation-6736951"
+        },
+        {
+          "source": "SCMP",
+          "title": "Finland says downed unmanned object likely Russian missile, unlikely deliberate",
+          "link": "https://www.scmp.com/news/world/europe/article/3379361/finland-says-downed-unmanned-object-likely-russian-missile-unlikely-deliberate"
+        },
+        {
+          "source": "The Hindu",
+          "title": "Finnish President says downed object was likely Russian cruise missile",
+          "link": "https://www.thehindu.com/news/international/finnish-president-says-downed-object-was-likely-russian-cruise-missile/article71856784.ece"
+        }
+      ]
+    },
+    {
+      "key": "us-china-chip-export-controls",
+      "headline": "Trump vows to sign AI chip export limits despite China's warnings of trade chaos",
+      "region": "US",
+      "theme": "Trade & sanctions",
+      "summary": "President Donald Trump confirmed he will sign the Export Controls Modernisation Act, a congressional measure imposing comprehensive restrictions on China's access to advanced American computing and AI chips. Trump acknowledged the law could provoke a major trade confrontation, but noted he intends to utilize built-in presidential discretion to determine which specific chip sales proceed. Beijing issued an urgent warning against enacting the bill, arguing that the controls will trigger global supply chain chaos and promising resolute countermeasures. Global tech markets and supply chain planners are awaiting Beijing's retaliatory measures, which may target critical mineral shipments or foreign technology firms.",
+      "coverage_note": "Western reporting highlighted Trump's intent to apply administrative discretion to preserve some commercial latitude, whereas Chinese state reactions characterized the legislation as an aggressive disruption of global economic stability requiring retaliation.",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "source": "BBC World",
+          "title": "China warns of global economic chaos over US chip law",
+          "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "Supply chain ‘chaos’: China warns US against signing export bill",
+          "link": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss"
+        },
+        {
+          "source": "NPR World",
+          "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+          "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+        },
+        {
+          "source": "The Hindu",
+          "title": "China urges Trump to block U.S. chip Bill, warns of 'resolute' countermeasures",
+          "link": "https://www.thehindu.com/news/international/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures/article71856250.ece"
+        },
+        {
+          "source": "Reuters",
+          "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "us-cuba-military-tensions",
+      "headline": "Trump weighs military intervention against Cuba within weeks amid escalating tensions",
+      "region": "US",
+      "theme": "Conflict & security",
+      "summary": "President Donald Trump stated that he will decide within the next couple of weeks whether to initiate military operations against Cuba, refusing to rule out armed action to force a change of government. Trump described the island as residing in a very weakened condition following a severe US energy blockade and compounding economic sanctions, while noting that Secretary of State nominee Marco Rubio is communicating with Havana. In response, China urged Washington to cease threats of force and declared firm support for Cuban national sovereignty. Observers are monitoring whether US troop deployments near the Caribbean island signal operational preparations or aggressive coercive diplomacy.",
+      "coverage_note": "US and Western coverage focused on Trump's public deliberation and diplomatic channels run by Rubio, while Chinese statements emphasized national sovereignty and condemned Washington's threats of military coercion.",
+      "image": {
+        "url": "https://s.france24.com/media/display/20284246-ffe1-11f1-bbfa-c96e65c7c051/w:1024/p:16x9/4777a649ac562c5f21689abc9acbb9bc27ecd228.jpg",
+        "credit": "France 24",
+        "link": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary"
+      },
+      "sources": [
+        {
+          "source": "France 24",
+          "title": "Trump to decide on Cuba intervention in the 'next couple of weeks'",
+          "link": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary"
+        },
+        {
+          "source": "BBC World",
+          "title": "Why are tensions high between the US and Cuba right now?",
+          "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Africanews",
+          "title": "Cuba marks 'saddest' Christmas amid threat of U.S. invasion",
+          "link": "http://www.africanews.com/2026/12/25/cuba-marks-saddest-christmas-amid-threat-of-us-invasion/"
+        },
+        {
+          "source": "The Hindu",
+          "title": "China says U.S. should ‘cease threats of force’ against Cuba",
+          "link": "https://www.thehindu.com/news/international/china-says-us-should-cease-threats-of-force-against-cuba/article71855885.ece"
+        },
+        {
+          "source": "Reuters LatAm",
+          "title": "Trump says Rubio speaking to Cuba, describes country as in 'a very weakened state'",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWm9falNjamF0OGFPdTBoeHFxVUN3SzA4b1Z1d2VoTWY1VDl5MWdzcEZJSXZBeGwwU1o2cV96Q2xYdFBMRXp6dVBWYjFvbDRpUEYwZTNsWWVZT09vTXgzaGY1ZVBtMXNLMzhFdm9IcThnc1FacWhER0ZDRGpIVmVmVzZVS1N6SUtEczI3aGVRSkZ0Yzg0U01BU0JsZVF6d1FQbmNwVDVpSDlJcDdxOUZST1NMbnFuaDI0MGZKbXpn?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "iraq-drone-strike-iran",
+      "headline": "Iraqi militia claims Kuwait drone strike as Iran threatens Gulf AI assets",
+      "region": "Middle East",
+      "theme": "Conflict & security",
+      "summary": "Iraqi armed group Kataeb Hezbollah claimed responsibility for a drone strike targeting a US military base in Kuwait, marking the militia's first claimed operation since an earlier ceasefire broke down. Kuwait confirmed the projectiles were launched from Iraqi soil, prompting formal diplomatic condemnations from Saudi Arabia, Egypt, Jordan, and the United Arab Emirates. Simultaneously, Iranian defense spokesmen threatened to strike US-linked artificial intelligence infrastructure located in Gulf partner nations if open hostilities resume. Maritime security concerns also intensified after the Iranian navy reported that two commercial tankers struck sea mines east of the Strait of Hormuz.",
+      "coverage_note": "Gulf state coverage focused on the violation of Kuwaiti sovereignty by Iraqi non-state militias, while Iranian outlets gave prominence to strategic threats warning neighboring countries hosting US military and digital infrastructure.",
+      "image": {
+        "url": "https://th-i.thgim.com/public/incoming/vellzw/article71857461.ece/alternates/LANDSCAPE_1200/2026-12-19T193424Z_2033341178_RC27BPALK3PZ_RTRMADP_3_IRAQ-SECURITY-KATAIB-PROTESTS.JPG",
+        "credit": "The Hindu",
+        "link": "https://www.thehindu.com/news/international/iraqs-kataeb-hezbollah-claims-it-targeted-us-base-in-kuwait/article71857447.ece"
+      },
+      "sources": [
+        {
+          "source": "Middle East Eye",
+          "title": "Iraq's Kataeb Hezbollah claims Thursday attack on Kuwait",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-kataeb-hezbollah-claims-thursday-attack-kuwait"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+          "link": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss"
+        },
+        {
+          "source": "The Hindu",
+          "title": "Iraq's Kataeb Hezbollah claims it targeted U.S. base in Kuwait",
+          "link": "https://www.thehindu.com/news/international/iraqs-kataeb-hezbollah-claims-it-targeted-us-base-in-kuwait/article71857447.ece"
+        }
+      ]
+    },
+    {
+      "key": "israel-us-eisenkot-trump",
+      "headline": "Israeli PM Eisenkot meets US Democrats to repair ties following Mar-a-Lago talks",
+      "region": "Middle East",
+      "theme": "Diplomacy & summits",
+      "summary": "Israeli Prime Minister Gadi Eisenkot conducted phone discussions with top US congressional Democrats, including Chuck Schumer and Hakeem Jeffries, in an effort to restore bipartisan backing after his initial summit with President Trump. Eisenkot conveyed Israel's backing for the Trump administration's Gaza framework, which hinges on the disarmament of Hamas. Concurrently, international alarm mounted among Palestinian landowners and diplomats over expanding West Bank settlement housing and plans to construct a permanent US embassy complex in Jerusalem. Eisenkot faces the delicate task of balancing right-wing coalition demands with Washington's broader regional requirements.",
+      "coverage_note": "Israeli readouts accentuated bipartisan consensus and shared strategic objectives with US leadership, whereas regional reporting centered heavily on continuing Palestinian land appropriation and protests against embassy construction in Jerusalem.",
+      "image": {
+        "url": "https://www.middleeasteye.net/sites/default/files/images-story/AFP__20260521__2277504364__v2__HighRes__DemocraticLeadersRepHakeemJeffriesAndSenChuc-2.jpg",
+        "credit": "Middle East Eye",
+        "link": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-holds-call-top-us-democrats-bid-mend-strained-relations"
+      },
+      "sources": [
+        {
+          "source": "Middle East Eye",
+          "title": "Eisenkot holds call with top US Democrats in bid to mend strained relations",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-holds-call-top-us-democrats-bid-mend-strained-relations"
+        },
+        {
+          "source": "The Hindu",
+          "title": "Israeli PM Eisenkot speaks with top Democrats to reset ties",
+          "link": "https://www.thehindu.com/news/international/israeli-pm-eisenkot-speaks-with-top-democrats-to-reset-ties/article71857140.ece"
+        },
+        {
+          "source": "Guardian World",
+          "title": "Alarm at US building new Jerusalem embassy on Palestinian land",
+          "link": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land"
+        }
+      ]
+    },
+    {
+      "key": "japan-defense-overhaul",
+      "headline": "Japan greenlights record $82.8 billion defense budget expanding autonomous strike systems",
+      "region": "East Asia",
+      "theme": "Conflict & security",
+      "summary": "Japan's Cabinet approved a record defense budget exceeding $82.8 billion for the coming fiscal year, cementing Tokyo's ambitious military restructuring program. The spending package sharply increases procurement for uncrewed aerial systems, long-range counterstrike capability, and stealth technology designed to deter regional adversaries. The move comes as Washington and Tokyo actively negotiate restructuring the command architecture of US Forces Japan to enhance combined operational readiness. Fiscal analysts caution that despite current tax windfalls underwriting the increase, mounting sovereign debt and aging demographics present severe headwinds for sustained defense outlays.",
+      "coverage_note": "",
+      "image": {
+        "url": "https://th-i.thgim.com/public/incoming/ip8ftd/article71856004.ece/alternates/LANDSCAPE_1200/2026-12-21T094456Z_1349271607_RC2AAPAK5943_RTRMADP_3_JAPAN-BOJ-POLITICS.JPG",
+        "credit": "The Hindu",
+        "link": "https://www.thehindu.com/news/international/japan-approves-a-record-828-billion-defense-budget-ramping-up-drones-and-stealth-strike/article71855992.ece"
+      },
+      "sources": [
+        {
+          "source": "The Hindu",
+          "title": "Japan approves a record $82.8 billion defense budget, ramping up drones and stealth strike",
+          "link": "https://www.thehindu.com/news/international/japan-approves-a-record-828-billion-defense-budget-ramping-up-drones-and-stealth-strike/article71855992.ece"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "Japan greenlights draft budget with record spending hikes",
+          "link": "https://asia.nikkei.com/politics/japan-greenlights-draft-budget-with-record-spending-hikes"
+        },
+        {
+          "source": "Reuters",
+          "title": "Japan's record budget rides tax windfall, but long-term fiscal risks loom",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYzZPR0lKVVRkeU9jUUQ5dUFWVjlUWlZVU1hnUnRZRlRfM0tRUHpVUVc3cVFWZHJHS05MQTN5QlhENXpBRW5Ka1VyMlNoY2NSeXBiV25XWDUxdkFVSXVsZkhZQTdwUEdMak5ObENYS1drQkhiYndfTDc0X1FxSkFjdExDVjc3SXE0TkxSdmNPMDkyQ3VVeFc2OFZDSmVxckZvN2NpNnZBQWZFVVpXU25HVnpR?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "south-korea-customs-ai-breach",
+      "headline": "South Korea investigates suspected AI-driven breach of 860,000 traveler records",
+      "region": "East Asia",
+      "theme": "Conflict & security",
+      "summary": "South Korea's customs authorities opened an extensive investigation after a suspected AI-driven cyberattack penetrated the nation's electronic customs declaration platform. The breach exposed personal data belonging to an estimated 860,000 travelers, including names, dates of birth, and passport identification details. Investigators are analyzing whether machine-learning intrusion techniques enabled the attackers to evade standard border security firewalls and extract bulk databases unnoticed. The incident highlights growing state-level vulnerability to sophisticated automated hacking tools across critical national transportation and customs networks.",
+      "coverage_note": "",
+      "image": {
+        "url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/25/6bb52b93-9840-4ea2-ae65-19f8c2684e8a_b4c54029.jpg?itok=_2LIx2fk&v=1798182883",
+        "credit": "SCMP",
+        "link": "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers"
+      },
+      "sources": [
+        {
+          "source": "SCMP",
+          "title": "South Korea flags suspected AI hack that exposed data of 860,000 travellers",
+          "link": "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+          "link": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss"
+        },
+        {
+          "source": "Reuters",
+          "title": "South Korea says suspected AI hack exposes data of 860,000 travellers",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "bangladesh-hasina-planned-return",
+      "headline": "Bangladesh tightens security nationwide as Sheikh Hasina confirms Monday return",
+      "region": "South & Southeast Asia",
+      "theme": "Elections & government",
+      "summary": "Bangladesh has placed security forces on high alert and tightened borders after the Awami League announced that ousted former prime minister Sheikh Hasina will return from Indian exile on Monday via the Benapole land crossing. Hasina's planned return comes despite a domestic court sentencing her to death for crimes against humanity following her government's violent collapse. Her party called on supporters to assemble en masse at the border, raising urgent fears of widespread civil unrest and confrontations with interim authorities. Regional actors, including political figures in Sri Lanka, urged Bangladesh to guarantee her physical safety while commending India for sheltering her.",
+      "coverage_note": "Bangladeshi state and independent media focused on widespread public trepidation and heightened security measures against violent unrest, whereas Awami League announcements framed the journey as a triumphant and lawful political homecoming.",
+      "image": {
+        "url": "https://th-i.thgim.com/public/incoming/ddm084/article71856710.ece/alternates/LANDSCAPE_1200/Bangladesh_Sheikh_Hasina_59262.jpg",
+        "credit": "The Hindu",
+        "link": "https://www.thehindu.com/news/international/hasina-announces-december-28-return-to-bangladesh/article71856691.ece"
+      },
+      "sources": [
+        {
+          "source": "The Hindu",
+          "title": "Sheikh Hasina to return to Bangladesh on December 28: Awami League",
+          "link": "https://www.thehindu.com/news/international/hasina-announces-december-28-return-to-bangladesh/article71856691.ece"
+        },
+        {
+          "source": "BBC World",
+          "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+          "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "France 24",
+          "title": "Ex-PM Hasina plans to enter Bangladesh",
+          "link": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh"
+        },
+        {
+          "source": "CNA",
+          "title": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence",
+          "link": "https://www.channelnewsasia.com/asia/ousted-pm-sheikh-hasina-bangladesh-return-6737071"
+        },
+        {
+          "source": "SCMP",
+          "title": "Bangladesh ex-PM Hasina plans to return on Monday from India, her party says",
+          "link": "https://www.scmp.com/news/asia/south-asia/article/3379366/bangladesh-ex-pm-hasina-plans-return-monday-india-her-party-says"
+        },
+        {
+          "source": "DW",
+          "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
+          "link": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-rdf"
+        }
+      ]
+    },
+    {
+      "key": "dr-congo-kinshasa-floods",
+      "headline": "Floods in DR Congo capital Kinshasa kill at least 115 amid infrastructure collapse",
+      "region": "Africa",
+      "theme": "Other politics",
+      "summary": "Days of torrential rainfall in the Democratic Republic of Congo have triggered catastrophic flooding and landslides across Kinshasa, leaving at least 115 people dead. Provincial authorities confirmed that clogged canals and the overflowing Ndjili River led to widespread building collapses, mudslides, and electrocutions, displacing more than 5,600 households. The disaster has exposed severe infrastructure deficits in the megacity of 17 million residents, where unplanned urban expansion and neglected drainage systems magnify vulnerability to extreme weather events. Emergency rescue teams continue to operate in hardest-hit districts while civic leaders demand emergency infrastructure overhauls.",
+      "coverage_note": "",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/18ac/live/65202da0-0009-11f2-83aa-1be806eb3ef7.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "source": "BBC World",
+          "title": "DR Congo floods kill at least 115 in Kinshasa",
+          "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "France 24",
+          "title": "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
+          "link": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa"
+        },
+        {
+          "source": "Africanews",
+          "title": "DRC: At least 115 killed in four days of flooding in Kinshasa",
+          "link": "http://www.africanews.com/2026/12/25/drc-at-least-115-killed-in-four-days-of-flooding-in-kinshasa/"
+        },
+        {
+          "source": "The Hindu",
+          "title": "DR Congo’s capital Kinshasa floods leave at least 115 dead",
+          "link": "https://www.thehindu.com/news/international/dr-congos-capital-kinshasa-floods-leave-at-least-115-dead/article71857440.ece"
+        }
+      ]
+    },
+    {
+      "key": "pope-christmas-address-2026",
+      "headline": "Pope Leo XIV decries civilian toll in global wars and warns against unguided AI",
+      "region": "Global / other",
+      "theme": "Other politics",
+      "summary": "In his Christmas Urbi et Orbi blessing from St. Peter's Basilica, Pope Leo XIV delivered an impassioned plea highlighting the suffering of children and civilians trapped in conflicts across Ukraine, Gaza, and Sudan. The pontiff condemned persistent violations of international humanitarian law, decrying the darkness of war and mounting global indifference to human misery. Departing from traditional seasonal homilies, the Pope also issued a stark warning regarding artificial intelligence, urging societies not to allow the relentless pursuit of technological dominance and commercial profit to supplant human dignity. The address underscores the Vatican's concerted push to place ethics at the center of international security and technological governance.",
+      "coverage_note": "",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d563/live/787cf3c0-005d-11f2-b462-6bbda1ac84cb.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "source": "Reuters",
+          "title": "Pope Leo issues Christmas 'wake-up' call over AI and global wars",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5"
+        },
+        {
+          "source": "BBC World",
+          "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+          "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Guardian World",
+          "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+          "link": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+          "link": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss"
+        },
+        {
+          "source": "France 24",
+          "title": "Pope seeks end to humanity's darkness",
+          "link": "https://www.france24.com/en/pope-seeks-end-to-humanity-s-darkness"
+        },
+        {
+          "source": "NPR World",
+          "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+          "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
+        }
+      ]
+    }
+  ],
+  "reading_list": [
+    {
+      "source": "Foreign Policy",
+      "title": "Is the Juice Worth the Squeeze With Export Controls?",
+      "link": "https://foreignpolicy.com/2026/12/23/chips-ai-exports-trump-act-semiconductor/",
+      "why": "Examines whether aggressive US export controls on artificial intelligence hardware achieve strategic containment or risk alienating essential partners while provoking costly Chinese retaliation."
+    },
+    {
+      "source": "Foreign Policy",
+      "title": "Trump’s Cryptic Cuba Threats",
+      "link": "https://foreignpolicy.com/2026/12/23/trump-cuba-drones-military-action-guantanamo-bay-congress/",
+      "why": "Analyzes the rising bipartisan concern and geopolitical calculations behind President Trump's veiled threats to launch military operations against Cuba."
+    },
+    {
+      "source": "The Diplomat",
+      "title": "Fear and Loathing in New Bangladesh",
+      "link": "https://thediplomat.com/2026/12/fear-and-loathing-in-new-bangladesh/",
+      "why": "Explores the intense political polarization and institutional instability gripping Bangladesh during its turbulent democratic transition as Sheikh Hasina prepares a defiant return."
+    },
+    {
+      "source": "War on the Rocks",
+      "title": "Key Challenges for U.S. Defense and Security Policy in 2027",
+      "link": "https://warontherocks.com/key-challenges-for-u-s-defense-and-security-policy-in-2027/",
+      "why": "Presents expert analysis arguing that the most dangerous security vulnerabilities facing the United States in 2027 originate from internal political friction rather than external adversaries."
+    }
+  ],
+  "warnings": [
+    "Crisis Group: no articles in the last 96h",
+    "BBC Latin America: no articles in the last 30h"
+  ],
+  "usage": {
+    "model": "gemini-3.8-flash",
+    "input_tokens": 18091,
+    "output_tokens": 2639,
+    "thinking_tokens": 8911
+  }
+}
