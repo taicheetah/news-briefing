@@ -1,0 +1,479 @@
+{
+  "date": "2026-12-27",
+  "date_long": "Sunday, 27 December 2026",
+  "generated_at": "2026-12-27T08:23:25+09:00",
+  "overview": "Renewed military strikes disrupted brief holiday respites across key conflict zones, with Russian missile barrages hitting Kyiv immediately after a Christmas truce expired and fresh airspace incursions triggering alarm on NATO's eastern flank. In the Middle East, an Israeli strike targeting Hezbollah's military leadership near Beirut intersected with civil airport blockades in Lebanon, while deadly Houthi attacks struck a Yemeni school and intercepted debris killed civilians in Riyadh. Meanwhile, the United States intensified naval pressure on Cuba as warship movements drew bipartisan scrutiny, and South Korea pushed forward on nuclear submarine ambitions. Across the developing world, acute security challenges and political unrest escalated in Lake Chad and Bangladesh, alongside widespread devastation caused by El Nino-driven storms in South America.",
+  "stories": [
+    {
+      "key": "ukraine-russia-strikes-truce",
+      "headline": "Russian Missiles Hit Kyiv and Other Cities as Christmas Ceasefire Expires",
+      "region": "Europe",
+      "theme": "Conflict & security",
+      "summary": "Russian forces launched missile strikes against Kyiv and other Ukrainian cities shortly after the expiration of a 48-hour Christmas ceasefire, killing at least one person and wounding 13. Ukrainian President Volodymyr Zelenskyy warned that Moscow is stockpiling missiles to conduct further massive strikes targeting municipal energy and water infrastructure before the year's end. The attacks interrupted utilities across parts of Kyiv as residents sought shelter amid freezing winter conditions. Observers are watching whether two additional planned holiday truces will take place or collapse under renewed hostilities.",
+      "coverage_note": "",
+      "image": {
+        "url": "https://s.france24.com/media/display/0124e9aa-014c-11f2-b65c-b345180e84f4/w:1024/p:16x9/EN-20261226-160754-160932-CS.jpg",
+        "credit": "France 24",
+        "link": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends"
+      },
+      "sources": [
+        {
+          "source": "France 24",
+          "title": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
+          "link": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends"
+        },
+        {
+          "source": "Guardian World",
+          "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+          "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+        },
+        {
+          "source": "BBC World",
+          "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+          "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+          "link": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss"
+        },
+        {
+          "source": "CNA",
+          "title": "Zelenskyy warns of Russia strikes before New Year as thousands without heating in Kyiv",
+          "link": "https://www.channelnewsasia.com/world/zelenksyy-warn-russia-strike-new-year-6737736"
+        },
+        {
+          "source": "AP",
+          "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "finland-airspace-drone-shootdown",
+      "headline": "NATO Flank on Alert as Finland and Poland Report Fresh Russian Airspace Incursions",
+      "region": "Europe",
+      "theme": "Conflict & security",
+      "summary": "Finland accused Russia of a second airspace violation in a week after detecting a military aircraft over the Gulf of Finland near Porvoo, days after shooting down an armed cruise missile. In neighboring Poland, the military confirmed a Russian drone breached its airspace before crashing in the southeast, likely following electronic countermeasures. NATO officials reiterated commitments to bolster air defenses along the alliance's eastern frontier in response to the recurring incursions. Western allies are assessing whether the incidents reflect intentional electronic warfare probing or operational spillover from strikes against Ukraine.",
+      "coverage_note": "",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "source": "BBC World",
+          "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+          "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "France 24",
+          "title": "Polish army says airspace breached by Russian drone",
+          "link": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends"
+        },
+        {
+          "source": "Guardian World",
+          "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+          "link": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
+        },
+        {
+          "source": "SCMP",
+          "title": "Poland says Russian drone crashed on its territory",
+          "link": "https://www.scmp.com/news/world/russia-central-asia/article/3379423/poland-says-russian-drone-crashed-its-territory"
+        },
+        {
+          "source": "CNA",
+          "title": "Suspected Russian drone crashes in southeast Poland",
+          "link": "https://www.channelnewsasia.com/world/russian-drone-crash-southeast-poland-6737866"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "Poland and Finland report new Russian military airspace violations",
+          "link": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "key": "lebanon-hezbollah-disarmament-protests",
+      "headline": "Israel Strikes Hezbollah Commander Near Beirut as Protests Paralyze Airport",
+      "region": "Middle East",
+      "theme": "Conflict & security",
+      "summary": "The Israeli military launched an airstrike just south of Beirut targeting Hezbollah's chief of staff, Bilal Abu Issa, marking the closest strike to the Lebanese capital since a June ceasefire. Concurrently, Hezbollah demonstrators escalated protests by staging an open-ended sit-in that blocked road access to Beirut's international airport and forced flight cancellations. The Iran-backed group is demonstrating against government moves to enforce disarmament and ban its military operations, while also demanding the release of detained members. The confluence of domestic political paralysis and Israeli military escalation risks shattering the fragile six-month truce.",
+      "coverage_note": "",
+      "image": {
+        "url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/644aedc0-3673-4278-98cf-362cbdbbde5e_3253019f.jpg?itok=QGwNhDxJ&v=1798324737",
+        "credit": "SCMP",
+        "link": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon"
+      },
+      "sources": [
+        {
+          "source": "Guardian World",
+          "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
+          "link": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
+        },
+        {
+          "source": "SCMP",
+          "title": "Israel says it killed Hezbollah chief of staff in Lebanon",
+          "link": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon"
+        },
+        {
+          "source": "BBC World",
+          "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+          "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "France 24",
+          "title": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
+          "link": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss"
+        },
+        {
+          "source": "CNA",
+          "title": "Israeli military says it struck senior Hezbollah member",
+          "link": "https://www.channelnewsasia.com/world/israel-military-strike-senior-hezbollah-member-6737841"
+        }
+      ]
+    },
+    {
+      "key": "us-cuba-military-tensions",
+      "headline": "US Warship Sighted Off Cuba as Lawmakers Warn Against Military Intervention",
+      "region": "US",
+      "theme": "Conflict & security",
+      "summary": "The USS Hershel 'Woody' Williams was spotted operating off the coast of Cuba, intensifying speculation surrounding President Donald Trump's threats of potential military intervention against the island. US Southern Command characterized the movements as routine maritime and amphibious training, but congressional lawmakers from both parties have increasingly urged caution against armed action. The escalation follows severe US sanctions and aggressive rhetoric that have pushed bilateral tensions to their highest level in years. Analysts are monitoring whether Washington will maintain naval pressure or initiate direct operations as domestic political pressure builds in Florida.",
+      "coverage_note": "The Guardian highlighted growing hopes among Miami Cuban exiles that Marco Rubio could oversee regime change, whereas Al Jazeera focused primarily on bipartisan warnings in Washington against military entanglement.",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "source": "BBC World",
+          "title": "Why are tensions high between the US and Cuba right now?",
+          "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+          "link": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss"
+        },
+        {
+          "source": "France 24",
+          "title": "US warship spotted off the coast of Cuba amid mounting tensions",
+          "link": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions"
+        },
+        {
+          "source": "SCMP",
+          "title": "US military tight-lipped after warship spotted off Cuba’s coast",
+          "link": "https://www.scmp.com/news/world/americas/article/3379419/us-military-tight-lipped-after-warship-spotted-cubas-coast"
+        },
+        {
+          "source": "Guardian World",
+          "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
+          "link": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio"
+        },
+        {
+          "source": "The Hindu",
+          "title": "U.S. warship spotted off Cuba as fears of military strike mount",
+          "link": "https://www.thehindu.com/news/international/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount/article71858402.ece"
+        }
+      ]
+    },
+    {
+      "key": "iraq-drone-strike-iran",
+      "headline": "Iraq Faces Security Crisis Over Militia Threats to US Embassy and Gulf Shipping",
+      "region": "Middle East",
+      "theme": "Conflict & security",
+      "summary": "Baghdad placed security forces on high alert after the pro-Iran militia Kataeb Hezbollah threatened strikes on the US embassy and Prime Minister Ali al-Zaidi's interests following arrests of its members. Simultaneously, regional maritime risks expanded after Iran reported multiple oil tankers caught fire from naval mines near the Strait of Hormuz, alongside claims that an Iraqi militia targeted a US installation in Kuwait. Iranian officials urged dialogue to resolve the standoff in Baghdad, while an Iraqi delegation visited Tehran to address maritime attacks that have already inflicted $700 million in losses on Iraqi oil shipments. Observers are tracking whether Iraqi security forces can deter militia actions without fracturing the fragile coalition government.",
+      "coverage_note": "",
+      "image": {
+        "url": "https://www.middleeasteye.net/sites/default/files/images-story/An%20Iraqi%20army%20armoured%20vehicle%20is%20deployed%20near%20the%20Tigris%20River%20to%20protect%20the%20US%20embassy%20in%20Baghdad%E2%80%99s%20fortified%20Green%20Zone%2C%208%20March%202026%20%28Ahmad%20al-Rubaye%20AFP%29.jpg",
+        "credit": "Middle East Eye",
+        "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iraq-high-alert-after-kataeb-hezbollah-warns-residents-near-us-embassy"
+      },
+      "sources": [
+        {
+          "source": "Middle East Eye",
+          "title": "Iraq on high alert after Kataeb Hezbollah warns residents near US embassy to leave",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iraq-high-alert-after-kataeb-hezbollah-warns-residents-near-us-embassy"
+        },
+        {
+          "source": "The Hindu",
+          "title": "Iraq authorities vow to respond 'with iron fist' after pro-Iran group threats",
+          "link": "https://www.thehindu.com/news/international/iraq-authorities-vow-to-respond-with-iron-fist-after-pro-iran-group-threats/article71860041.ece"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss"
+        },
+        {
+          "source": "Africanews",
+          "title": "Iran says more tankers caught fire after hitting mines in Hormuz Strait",
+          "link": "http://www.africanews.com/2026/12/26/iran-says-more-tankers-caught-fire-after-hitting-mines-in-hormuz-strait/"
+        },
+        {
+          "source": "AP",
+          "title": "An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXFlTDFXaEpXdzBEWUdXQkRGTHVRYjFNWDFqTUpNVldFbkwxNGQybVNBTnN5ZTNfSnBDV2lGSEFmalZ1TkprQ2k1bzRyMldQNTA4dkw2cl9sdi1ndEl0TDRWMXdfZjFMa2NxenE3b3VPWU91NzFQTzJfeU1NWENYQVZSMGNaX2ctalkzbFhVaUFqcFk0c2VOZUpDMlRhRW1y?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "yemen-houthi-missile-strikes",
+      "headline": "Houthi Drone Hits School in Taiz and Intercepted Missile Kills Two in Riyadh",
+      "region": "Middle East",
+      "theme": "Conflict & security",
+      "summary": "A Houthi drone strike on a school sheltering displaced civilians in Yemen's southwestern city of Taiz killed seven people and injured 60, as the rebel group advanced to capture strategic high ground overlooking the city. Hours later, Saudi air defense forces intercepted a ballistic missile over Riyadh, but falling shrapnel killed two civilian women and wounded dozens in the capital. The Saudi-led coalition condemned the attack, while Gulf states voiced unified diplomatic condemnation of the cross-border escalation. The surge in attacks shatters recent lulls and threatens to trigger broader retaliatory airstrikes across Yemen.",
+      "coverage_note": "",
+      "image": {
+        "url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/e4a33324-0603-4ef1-b04e-078cf0310e9b_8f6ab47d.jpg?itok=dw0YAroI&v=1798299141",
+        "credit": "SCMP",
+        "link": "https://www.scmp.com/news/world/middle-east/article/3379414/houthi-drone-strike-yemen-school-kills-7-wounds-60"
+      },
+      "sources": [
+        {
+          "source": "Guardian World",
+          "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+          "link": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+          "link": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
+        },
+        {
+          "source": "SCMP",
+          "title": "Houthi drone strike on Yemen school kills 7, wounds 60",
+          "link": "https://www.scmp.com/news/world/middle-east/article/3379414/houthi-drone-strike-yemen-school-kills-7-wounds-60"
+        },
+        {
+          "source": "The Hindu",
+          "title": "2 women killed in Saudi capital by debris from intercepted missile",
+          "link": "https://www.thehindu.com/news/international/2-women-killed-in-saudi-capital-by-debris-from-intercepted-missile/article71860002.ece"
+        },
+        {
+          "source": "Middle East Eye",
+          "title": "Houthis kill seven in Yemen's Taiz, say Yemeni armed forces",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-kill-seven-yemens-taiz-say-yemeni-armed-forces"
+        },
+        {
+          "source": "AP",
+          "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "south-korea-nuclear-submarine",
+      "headline": "South Korea Advances Nuclear Submarine Ambitions While Seeking US Fuel Deal",
+      "region": "East Asia",
+      "theme": "Conflict & security",
+      "summary": "South Korea's government confirmed it is moving forward with plans to construct conventionally armed, nuclear-propelled submarines, though an agreement with Washington regarding low-enriched uranium fuel remains unresolved. President Lee emphasized that the naval program is progressing to strengthen Seoul's deterrence against North Korea's expanding strategic capabilities. Securing US approval for nuclear fuel is a sensitive hurdle under the countries' bilateral nuclear pact, which restricts uranium enrichment for military propulsion. The initiative reflects South Korea's push for advanced autonomous defense capabilities amid persistent regional security concerns.",
+      "coverage_note": "",
+      "image": {
+        "url": "https://th-i.thgim.com/public/incoming/mqmand/article71859853.ece/alternates/LANDSCAPE_1200/2026-12-18T215007Z_1158791021_RC2LAPAE3GRS_RTRMADP_3_USA-TRUMP-SOUTH-KOREA.JPG",
+        "credit": "The Hindu",
+        "link": "https://www.thehindu.com/news/international/south-korean-begins-work-on-nuclear-submarine-seeks-fuel-from-us/article71859818.ece"
+      },
+      "sources": [
+        {
+          "source": "The Hindu",
+          "title": "South Korean begins work on nuclear submarine, seeks fuel from U.S.",
+          "link": "https://www.thehindu.com/news/international/south-korean-begins-work-on-nuclear-submarine-seeks-fuel-from-us/article71859818.ece"
+        },
+        {
+          "source": "AP",
+          "title": "South Korean president says nuclear submarine plan is advancing, but US fuel deal unresolved",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSWJWWmZ1YVl2b3p0VHh4U3ZxS1RIR0tmaGlVblh6V05UQnJtSko0RklCb3FTYWowejZidldoSV9BaHh5eU9USmFETUZNSjdmN0VUMEoyektTMzlTaW45eUVfWlpiTTV6TjZlRzZoUVFuZy1wbjY4NmZma3ZlXzJONWt5ZHlRZTUwVmNOWTZwbkpkUjdxSTU0TVRSbG1iUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "serbia-presidential-election",
+      "headline": "Serbia Prepares for Presidential Election Shadowed by Arms Factory Blast",
+      "region": "Europe",
+      "theme": "Elections & government",
+      "summary": "More than six million Serbians are scheduled to vote in a presidential election marked by high political friction following a deadly blast at an arms factory that killed at least 20 people. Frontrunner Radomir Saicic, a reformist candidate, stated that the cause of the disaster remains unknown and cautioned against premature blame on Russia. The vote is further complicated by a boycott by President Aleksandar Vucic's ruling Serbian Progressive Party. The outcome will test the reformist opposition's momentum and Serbia's delicate diplomatic positioning between Europe and Moscow.",
+      "coverage_note": "",
+      "image": {
+        "url": "https://s.france24.com/media/display/62f94342-014c-11f2-95c6-c96e65c7c051/w:1024/p:16x9/EN-20261226-170338-170527-CS.jpg",
+        "credit": "France 24",
+        "link": "https://www.france24.com/en/serbia-to-hold-presidential-election"
+      },
+      "sources": [
+        {
+          "source": "France 24",
+          "title": "Serbia to hold presidential election",
+          "link": "https://www.france24.com/en/serbia-to-hold-presidential-election"
+        },
+        {
+          "source": "Reuters",
+          "title": "EXCLUSIVE: Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWliRVlKcWJ6eElleFZEaEVUeWFUYTkzQV82WXV3MzJhaS12Y1lpWmtXY3JXQl9lQlFRVzNWdlg3cFd3VmhJQkZRUUhYa05pSEI1Qk1fUTdMald0RG1DUjBUaUxGc0pxNFBjSDVwZWxiRWo4WmRuNVUzQUV2UFVHUnVkUXhGa25vZ1J0cDloOFhwbVZILWtKVk5hTUFLcUp0U2lFZjdSMVdJdVlEQzFGMmJmWnBkeE9mM09kOUNrMUlHLW9GaHp3?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "lake-chad-boko-haram-attack",
+      "headline": "Boko Haram Ambush Kills 56 Chadian Soldiers in Lake Chad Basin",
+      "region": "Africa",
+      "theme": "Conflict & security",
+      "summary": "A Boko Haram attack on a Chadian military patrol in the Lake Chad region left 56 soldiers dead and 145 wounded in one of the military's deadliest recent encounters. Chad's armed forces reported killing more than 200 militants during the heavy clashes, which occurred near the border with Niger. The assault highlights the deteriorating security climate across the Sahel and Lake Chad basin, where regional armed groups continue to exploit porous borders despite multinational counterinsurgency efforts. Chadian authorities are expected to mount broad retaliatory sweeps across the border areas to prevent further incursions.",
+      "coverage_note": "",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "source": "BBC World",
+          "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Guardian World",
+          "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+          "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+        },
+        {
+          "source": "France 24",
+          "title": "Boko Haram attacks kill 56 in Chad",
+          "link": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad"
+        },
+        {
+          "source": "NPR World",
+          "title": "Boko Haram attack kills dozens of Chadian soldiers",
+          "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
+        },
+        {
+          "source": "The Hindu",
+          "title": "Attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members dead",
+          "link": "https://www.thehindu.com/news/international/attack-by-boko-haram-killed-many-chadian-soldiers-and-some-militia-members-also-died/article71858776.ece"
+        }
+      ]
+    },
+    {
+      "key": "bangladesh-hasina-planned-return",
+      "headline": "Unrest Flares Across Bangladesh Ahead of Ousted PM Sheikh Hasina's Planned Return",
+      "region": "South & Southeast Asia",
+      "theme": "Elections & government",
+      "summary": "Violent clashes, barricades, and arson broke out in Bangladeshi border districts as supporters of ousted prime minister Sheikh Hasina mobilized ahead of her announced return from exile in India. Interim authorities in Dhaka dispatched specialized security units and prosecutors to the Benapole-Jessore crossing to arrest Hasina, who faces a death sentence from the International Crimes Tribunal. Hasina remained defiant, declaring she has no fear for her life despite the warrant and calling the tribunal proceedings a kangaroo court. The showdown threatens widespread civil unrest as security forces brace for mass demonstrations along the border.",
+      "coverage_note": "",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7863/live/ff0de870-0136-11f2-a84a-8b8cbb0ee789.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "source": "BBC World",
+          "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+          "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss"
+        },
+        {
+          "source": "France 24",
+          "title": "Ex PM Hasina to return to Bangladesh on Monday",
+          "link": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday"
+        },
+        {
+          "source": "The Hindu",
+          "title": "‘Even if the struggle to safeguard our country costs me my life, I have no fear’: Sheikh Hasina",
+          "link": "https://www.thehindu.com/news/international/sheikh-hasina-vows-to-return-to-bangladesh-says-death-warrant-will-not-deter-her/article71858967.ece"
+        },
+        {
+          "source": "Reuters",
+          "title": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS0pCdVdtM1hrTW1rdVpaeFczSjZQSTZVclBvbGMzVnpRZ1JjZzdhcldKMGZaS1cxblI4aDdZWVAxODhZbmJoUWFNTUZjNHlZRF9POUNoTTZ3T2hYdlRRRDF3N0pTOEtEMTgtTHNWZHBTeWpiSFFOVXp3clFIdzJjbEhkS2lfZWVZaGtDc2NpOXZoRl9zdjBGeUhiR2diM2ZsX1A3UlNpa2hjR0Y1elNNNXJfUU5BNndiM2d3R1pJX1pmaG4yU1FNSVFpRQ?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "latin-america-el-nino-floods",
+      "headline": "Deadly Landslides and Floods Batter Peru, Ecuador, and Paraguay Under El Nino",
+      "region": "Latin America",
+      "theme": "Other politics",
+      "summary": "Severe weather attributed to an intense El Nino phenomenon has triggered widespread devastation across South America, killing dozens and forcing mass evacuations. In southeastern Peru, mudslides have left at least 73 dead and scores missing along mountain transport corridors, while neighboring Ecuador reported 17 fatalities from landslides in Esmeraldas province. Paraguay ordered the evacuation of entire towns, including 7,500 residents in Alberdi, as rising river waters overwhelmed flood defenses. Regional governments are deploying emergency military aid and coordinating humanitarian missions as rainfall is projected to persist.",
+      "coverage_note": "",
+      "image": {
+        "url": "https://s.france24.com/media/display/002cd1e4-010f-11f2-adcc-93f4f5b28d02/w:1024/p:16x9/EN-20261226-101220-101342-CS.jpg",
+        "credit": "France 24",
+        "link": "https://www.france24.com/en/peru-mudslide-death-toll-rises-to-73"
+      },
+      "sources": [
+        {
+          "source": "Guardian World",
+          "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+          "link": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru"
+        },
+        {
+          "source": "France 24",
+          "title": "Peru mudslide death toll rises to 73",
+          "link": "https://www.france24.com/en/peru-mudslide-death-toll-rises-to-73"
+        },
+        {
+          "source": "CNA",
+          "title": "Paraguay evacuates town of 7,500 amid floods linked to El Nino",
+          "link": "https://www.channelnewsasia.com/world/paraguay-evacuate-town-flood-el-nino-6737751"
+        },
+        {
+          "source": "MercoPress",
+          "title": "Brazil sends humanitarian mission to Paraguay as floods kill more than 25",
+          "link": "https://en.mercopress.com/2026/12/26/brazil-sends-humanitarian-mission-to-paraguay-as-floods-kill-more-than-25?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+        },
+        {
+          "source": "Reuters LatAm",
+          "title": "Ecuador landslides triggered by heavy rains kill 17",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRTlBdEQ0QWlyQzQtZWZqYjhPeTZQdmgzdzVyX1p5OFJhWUhsd011RGVJbjkwaFIydmFQVENaTGpkLTlTZWtXTGFPU2dqRXUtWE9pTGVsS3RabDBDcU9wX1FIOGN0YjJYNHZMV2stbFllb25nMXAwQkIzVWI2NWR6ODRXMXp4WGxnalFoRzhTRkxCR0x3OGZsV2VOa1I3bi1VbEM1b29TM2ZiYTNL?oc=5"
+        }
+      ]
+    }
+  ],
+  "reading_list": [
+    {
+      "source": "Foreign Policy",
+      "title": "Trump’s Cryptic Cuba Threats",
+      "link": "https://foreignpolicy.com/2026/12/23/trump-cuba-drones-military-action-guantanamo-bay-congress/",
+      "why": "It examines the bipartisan unease in Washington over potential military action against Cuba and the domestic political calculations behind the administration's threats."
+    },
+    {
+      "source": "Foreign Policy",
+      "title": "Is the Juice Worth the Squeeze With Export Controls?",
+      "link": "https://foreignpolicy.com/2026/12/23/chips-ai-exports-trump-act-semiconductor/",
+      "why": "It evaluates the strategic tradeoffs of tightening tech restrictions on semiconductor exports to China against the risks of supply chain disruption and allied friction."
+    },
+    {
+      "source": "Foreign Policy",
+      "title": "The Political Aftermath of This Year’s Energy Shock",
+      "link": "https://foreignpolicy.com/2026/12/25/us-iran-war-energy-oil-hormuz-top-reads/",
+      "why": "It analyzes how recent Middle Eastern conflict reshaped global energy markets and altered long-term geopolitical alignments."
+    },
+    {
+      "source": "The Diplomat",
+      "title": "South Korea’s Foreign Policy Team Overhaul Signals a Reset With Washington",
+      "link": "https://thediplomat.com/2026/12/south-koreas-foreign-policy-team-overhaul-signals-a-reset-with-washington/",
+      "why": "It explores South Korea's diplomatic reshuffle and its implications for Seoul's alliance coordination and regional security posture."
+    }
+  ],
+  "warnings": [
+    "Crisis Group: no articles in the last 96h",
+    "BBC Latin America: no articles in the last 30h"
+  ],
+  "usage": {
+    "model": "gemini-3.8-flash",
+    "input_tokens": 17515,
+    "output_tokens": 2870,
+    "thinking_tokens": 6369
+  }
+}
