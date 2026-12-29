@@ -1,0 +1,408 @@
+{
+  "date": "2026-12-29",
+  "date_long": "Tuesday, 29 December 2026",
+  "generated_at": "2026-12-29T11:45:21+09:00",
+  "overview": "Global politics on December 29 was dominated by pre-dawn US airstrikes on a naval shipyard in Havana Bay, which President Donald Trump defended as a pre-emptive strike against Cuban drone capabilities, prompting Cuba to sever diplomatic ties amid widespread international condemnation. In trade and technology, Trump announced he would allow congressional export curbs on advanced AI chips to China to become law without his signature to avoid damaging bilateral relations. In Europe, Russian barrages caused blackouts in Kyiv ahead of a planned truce as Vladimir Putin acknowledged a Russian cruise missile entered Finland due to a malfunction, while student leader Radomir Saičić swept Serbia's presidential election. Meanwhile, regional flashpoints escalated in South Asia and the Horn of Africa as Bangladesh blocked ousted leader Sheikh Hasina at the border amid fatal unrest, and Sudan declared Ethiopia an aggressor state over cross-border militia incursions.",
+  "stories": [
+    {
+      "key": "us-cuba-military-tensions",
+      "headline": "US Conducts Airstrikes on Havana Shipyard, Prompting Cuba to Sever Diplomatic Ties",
+      "region": "Latin America",
+      "theme": "Conflict & security",
+      "summary": "In the early hours of Monday, US warplanes struck a naval shipyard in Havana Bay, with President Donald Trump stating the precision strikes eliminated an offensive Cuban drone and missile program. Havana swiftly severed diplomatic ties with Washington, condemned the attack as unprovoked aggression, and insisted it possessed no offensive military capabilities. While Cuban-American exile groups celebrated in Miami, the strikes drew widespread condemnation from governments across Latin America and Europe, including US allies France and Australia. Trump warned that any retaliation would invite overwhelming destruction, as incoming congressional Democrats pledged to challenge his military authority.",
+      "coverage_note": "Western and Latin American outlets focused on international condemnation and domestic US legal debates, whereas regional state media emphasized Cuba's immediate diplomatic rupture and mass anti-imperialist marches in Havana.",
+      "image": {
+        "url": "https://s.france24.com/media/display/f831ee62-018a-11f2-8d38-b345180e84f4/w:1024/p:16x9/6745d734cb4d591828bd1e24e1a27339c527bbc8.jpg",
+        "credit": "France 24",
+        "link": "https://www.france24.com/en/video/20261228-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture"
+      },
+      "sources": [
+        {
+          "source": "France 24",
+          "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+          "link": "https://www.france24.com/en/video/20261228-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "US strikes Cuba live: Havana slams imperial aggression, vows no concessions",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss"
+        },
+        {
+          "source": "Guardian World",
+          "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
+          "link": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
+        },
+        {
+          "source": "The Hindu",
+          "title": "U.S. launches military strike on Cuba, warns against retaliation",
+          "link": "https://www.thehindu.com/news/international/usa-military-strikes-on-cuba-donald-trump-december-28-2026/article71864336.ece"
+        },
+        {
+          "source": "MercoPress",
+          "title": "Four F-35s, 32 bombs, nine minutes: how the US strike on Havana unfolded",
+          "link": "https://en.mercopress.com/2026/12/28/four-f-35s-32-bombs-nine-minutes-how-the-us-strike-on-havana-unfolded?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss"
+        },
+        {
+          "source": "Reuters LatAm",
+          "title": "Macron calls US strikes on Cuba a violation of international law",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdURYUDd4Yk05YlZhSUphUE9tUEtmaDdZbGxwSno1cXZiRzVMQ011T1hDNG1Vbnd4NExRVU1jYy1fM2hNazAycUF0em5VclBHWVdqZzJncEVhWXJoTVdmWHFEeG5ORURiT05IUDluTlVGLW1HRXB5Z09oR3BjTG9fSTJHdmJBSVZoRmJjWVZNZ005akRNQ1V1RVl3SHBibEpSTVlJeEwtTHdtR0U?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "ukraine-russia-strikes-truce",
+      "headline": "Russian Barrage Cuts Power in Kyiv Ahead of Truce as Ukraine Fires Domestic Missiles",
+      "region": "Europe",
+      "theme": "Conflict & security",
+      "summary": "Russian missile and drone attacks struck Kyiv and other Ukrainian regions, killing at least four people and triggering emergency blackouts ahead of a planned holiday ceasefire. Ukrainian President Volodymyr Zelensky announced that Ukraine achieved a milestone by deploying domestically produced ballistic and cruise missiles in operational strikes against targets inside Russia. Russian authorities reported that Ukrainian drone attacks injured nine people in southern Russia. The intense aerial exchanges underline the fragility of temporary holiday truces as both sides continue long-range strikes.",
+      "coverage_note": "Ukrainian coverage highlighted the strategic operational debut of home-grown ballistic missiles, while Russian wire reports focused on civilian casualties resulting from Ukrainian drone strikes in southern Russia.",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "source": "BBC World",
+          "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+          "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "France 24",
+          "title": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
+          "link": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire"
+        },
+        {
+          "source": "AP",
+          "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmN6S19qZW5tanA2emt4RmJ0UXc3X1p5ZFBJSDloRmRQSjJhOHUzQUxxWnpUcHlFTWMzYzY1Y3hsbXM0WEVKb1pwT3lpZUx0R1RMRnROOUNEZWI4M1gteHpXM1YtdGk3aGNVX1BxbF8yY1lKZWZGZUoxUkdoYlppMUZFNlg4cldDNWQwUWtLQnhBRGVXdVo0?oc=5"
+        },
+        {
+          "source": "Reuters",
+          "title": "Russian drone strikes on Ukraine kill one in Kyiv and six elsewhere",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQkJibGZyX0RCeWpXVHpmM2RhRmgzdnFTM0x1YmdrZWtFWGQ0aUhrM2xNbGdTNkNqZms0TkRqd18wdlVRaldwYlpMRDVReHVxQ05rb2lXaUEtTl9QdVU2RHhSRjFoY1JjZElFRFVLb3hqdWNrMXZXdmRWSlU1ZG4xbXpWWE5XREpGb3RGT1NpY0Vlb285M3RtUEVBMWNBR3FfQTZ2cW9PbEx3VzRBWVZrYTkxdlFtWEk0?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "us-china-chip-export-controls",
+      "headline": "Trump Declines to Sign AI Chip Curbs on China but Allows Measure to Become Law",
+      "region": "US",
+      "theme": "Trade & sanctions",
+      "summary": "US President Donald Trump announced he will not sign congressional legislation placing strict export limits on advanced artificial intelligence chips destined for China, though he will allow the bill to become law without his signature. Trump argued the bill would harm the US relationship with China, reversing his stance just days after promising to sign the legislation. The measure tightens restrictions on semiconductor exports and technology transfers, raising concerns about supply chain disruptions and Chinese countermeasures. Analysts are watching how Beijing will respond once the export controls formally take effect.",
+      "coverage_note": "Coverage emphasized Trump's swift reversal from earlier promises to sign the bill, framing his unsigned approval as an effort to distance himself from hawkish congressional policy while keeping the measures intact.",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "source": "BBC World",
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Reuters",
+          "title": "Trump will not sign China AI chip bill but will let it become law",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5"
+        },
+        {
+          "source": "Nikkei Asia",
+          "title": "Trump says he will let China chip curb bill become law without signing it",
+          "link": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-he-will-let-china-chip-curb-bill-become-law-without-signing-it"
+        },
+        {
+          "source": "SCMP",
+          "title": "Inside the new US chip bill: what it targets, how China might retaliate, and what’s next",
+          "link": "https://www.scmp.com/tech/tech-war/article/3379576/inside-new-us-chip-bill-what-it-targets-how-china-might-retaliate-and-whats-next"
+        },
+        {
+          "source": "AP",
+          "title": "What to know about how new US chip export curbs would impact China and the world",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcTQwa0FVWFBuR2tyZWNGYjlxSWNiaW8zTFJmbUprVkN3T3V0SFFZalhVNzBiMkt5c280U1BMdU1FZG1EUUNFLVNLYUR1ZWJVX21xc193MVBnTUN0UEhDZFE5WTRjT1FmUXEtVTlXekZWa3NYTU0tcjZsVzZhdWwwWTNiLWpKbVhfWUI3NmpoNHo4S0k?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "bangladesh-hasina-planned-return",
+      "headline": "Ousted Bangladesh PM Hasina Blocked at Border as Deadly Clashes Erupt",
+      "region": "South & Southeast Asia",
+      "theme": "Elections & government",
+      "summary": "Ousted Bangladeshi Prime Minister Sheikh Hasina was turned back at the land border after attempting to return from exile in India, following her departure during a student-led uprising two years ago. Her attempted homecoming sparked violent clashes across Bangladesh that left at least seven people dead. Dhaka maintains an active arrest warrant and death sentence against Hasina, while Indian border officials permitted her to reach the crossing on her regular passport. Hasina vowed to attempt another return, though her son suggested further efforts may wait until the current interim government changes.",
+      "coverage_note": "Bangladeshi and Western reports concentrated on the fatal clashes and domestic resistance to her return, while Indian reporting highlighted legal clearance procedures at the Petrapole border checkpoint.",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1451/live/4c9f2620-031d-11f2-b8b3-d573479f85cd.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "source": "Guardian World",
+          "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+          "link": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh"
+        },
+        {
+          "source": "Reuters",
+          "title": "Hasina says Bangladesh barred her entry as clashes kill seven",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0UwLWNzZXVEb3FnVXc5QVdNNnFtVU9uZlduTHh4ZndUZmJ4NG44bnZKQU1SUUZlOWh2TVo3R24xbTFMWjlJSENKRWo4Tzkwd1pJWFdOZ01OWjZ5M1k2RnUtYnR6cVM1Sll4MnJLVGJhV3YxT0I1ZXJwb1lLaTdDWkVXS2hMbzZiOVJRUTVQcFFObTgtZ2RPZy03NVltQVJhbFF2dUVoNFdfMUNDU2FDUzc5bnhydl9ndlVqckxn?oc=5"
+        },
+        {
+          "source": "AP",
+          "title": "Bangladesh bars former Prime Minister Sheikh Hasina’s return as deadly violence erupts",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWtzWm9tUGk0Y0xicExrclh6Q1dXNEZZLWliRm1iZlN1TVFGZVl4S0psYV9IemxxRlpKb3hid09nU2lFdjBHV3QtWXNlWF9jcTlDV2d1eFlUemREUFJidmNtV2NqekgtOHpxejJ6bnY4dTZheXB1ZzhXLVlMSEMySGFoNHgwVjBzcWxwaGJ3NnA4cm1wOElrc1lhVjNNUQ?oc=5"
+        },
+        {
+          "source": "BBC World",
+          "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+          "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "The Hindu",
+          "title": "Sheikh Hasina cleared Indian immigration on her own passport",
+          "link": "https://www.thehindu.com/news/national/sheikh-hasina-cleared-indian-immigration-on-her-own-passport/article71865656.ece"
+        }
+      ]
+    },
+    {
+      "key": "sudan-ethiopia-border-conflict",
+      "headline": "Sudan Brands Ethiopia an Aggressor State as Border Clashes Displace Thousands",
+      "region": "Africa",
+      "theme": "Conflict & security",
+      "summary": "Sudan declared neighboring Ethiopia an aggressor state and recalled its ambassador after accusing Addis Ababa of facilitating cross-border incursions by the paramilitary Rapid Support Forces (RSF). The resulting clashes along the Gedaref border have displaced thousands of civilians and endangered more than 55,000 refugees already sheltering in the region. The African Union and United Nations urged an immediate cessation of hostilities, warning that a border conflict could open a dangerous new front in Sudan's civil war. Ethiopia reaffirmed its commitment to regional stability, but Khartoum has demanded an emergency UN Security Council session.",
+      "coverage_note": "Sudanese statements portrayed Ethiopia as directly enabling RSF aggression, whereas Ethiopian official outlets stressed Addis Ababa's dedication to Horn of Africa peace and stability.",
+      "image": {
+        "url": "http://images.euronews.com/articles/stories/10/05/01/26/640x360_cmsv2_db3dab3c-d5ca-5228-8a3a-9bc1dc1785a7-10050126.jpg?1798434815",
+        "credit": "Africanews",
+        "link": "http://www.africanews.com/2026/12/28/sudan-declares-ethiopia-an-aggressor-state-as-thousands-flee-border-clashes/"
+      },
+      "sources": [
+        {
+          "source": "AllAfrica",
+          "title": "Sudan: Sudan Declares Ethiopia 'Aggressor State', Calls for Emergency UN Meeting",
+          "link": "https://allafrica.com/stories/202612280219.html"
+        },
+        {
+          "source": "Africanews",
+          "title": "Sudan declares Ethiopia an aggressor state as thousands flee border clashes",
+          "link": "http://www.africanews.com/2026/12/28/sudan-declares-ethiopia-an-aggressor-state-as-thousands-flee-border-clashes/"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+          "link": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss"
+        },
+        {
+          "source": "France 24",
+          "title": "Sudan clashes with Ethiopia over RSF cross border attacks",
+          "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks"
+        },
+        {
+          "source": "NPR World",
+          "title": "Sudan accuses Ethiopia of civil war involvement, threatening regional stability",
+          "link": "https://www.npr.org/2026/12/28/nx-s1-6093261/sudan-accuses-ethiopia-of-civil-war-involvement-threatening-regional-stability"
+        }
+      ]
+    },
+    {
+      "key": "finland-airspace-drone-shootdown",
+      "headline": "Putin Admits Russian Cruise Missile Entered Finland, Blaming Technical Malfunction",
+      "region": "Europe",
+      "theme": "Conflict & security",
+      "summary": "Russian President Vladimir Putin acknowledged during a telephone call with Finnish President Alexander Stubb that a Russian cruise missile shot down over Finland last week had entered Finnish airspace. Putin accepted responsibility but attributed the overflight to an unintentional technical malfunction. Finnish fighter jets had intercepted and destroyed the missile over a forested area, prompting heightened security alerts across NATO's northeastern flank. European leaders remain wary of Moscow's explanations, viewing the incident within the broader context of regional hybrid threats.",
+      "coverage_note": "Russian reporting emphasized Putin's explanation of a mechanical failure, while Nordic and European sources focused on NATO border readiness and fears of deliberate airspace probing.",
+      "image": {
+        "url": "https://s.france24.com/media/display/01b8e664-02d7-11f2-90d3-dda51d11c6f2/w:1024/p:16x9/AP26360413175685.jpg",
+        "credit": "France 24",
+        "link": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says"
+      },
+      "sources": [
+        {
+          "source": "France 24",
+          "title": "Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland",
+          "link": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says"
+        },
+        {
+          "source": "SCMP",
+          "title": "Finnish president says Putin blames ‘technical malfunction’ for missile entering Finland",
+          "link": "https://www.scmp.com/news/world/europe/article/3379595/finnish-president-says-putin-blames-technical-malfunction-missile-entering-finland"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+          "link": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss"
+        },
+        {
+          "source": "The Hindu",
+          "title": "Putin confirms Russian missile crossed into Finland last week in 'unintentional' incident",
+          "link": "https://www.thehindu.com/news/international/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident/article71866471.ece"
+        }
+      ]
+    },
+    {
+      "key": "serbia-presidential-election",
+      "headline": "Student-Backed Candidate Saičić Secures Landslide in Serbian Presidential Election",
+      "region": "Europe",
+      "theme": "Elections & government",
+      "summary": "Chemistry professor and newcomer Radomir Saičić, representing the Student List movement, declared a sweeping victory in Serbia's presidential election after capturing nearly 85% of the vote in preliminary counts. The historic win cements the rapid political ascent of the student-led movement, which mobilized widespread public frustration following months of anti-government unrest. Saičić's victory was facilitated in part by a boycott organized by the country's main traditional opposition parties. The outcome sets the stage for a dramatic political transition as student leaders prepare to assume presidential office.",
+      "coverage_note": "Outlets highlighted the paradox of a landslide victory exceeding 80% that occurred alongside a broad boycott by mainstream opposition parties.",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "source": "BBC World",
+          "title": "Serbia's student-led movement declares victory in presidential election",
+          "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Guardian World",
+          "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
+          "link": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest"
+        },
+        {
+          "source": "France 24",
+          "title": "Serbia election: Who is Radomir Saicic, the declared winner?",
+          "link": "https://www.france24.com/en/video/20261228-serbia-election-who-is-radomir-saicic-the-declared-winner"
+        },
+        {
+          "source": "Africanews",
+          "title": "Serbia's Student List candidate Radomir Saičić wins presidential election",
+          "link": "http://www.africanews.com/2026/12/28/serbias-student-list-candidate-radomir-saicic-wins-presidential-election/"
+        },
+        {
+          "source": "AP",
+          "title": "Early official tally confirms Students List candidate Saicic won Serbia presidency",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS0pkT2E2UENpRzBnelVqUTgxYVFtLXRQMWs4WDFTVXZIekc4RTNiNWwxT1NQTVJ6WlFuX1dEbTBZam9ELVhGdWRadDlaS1dYbXZuZkZMcHdCOVNzQjJtTGVyNmFrdzdFdTJsRkJPQnF2VGloRXZWOXRBQVRuZXdMMm9Dc1o2UzdCN1lDLWhjM1AxSjFSWVJyeEllYVpzLUlKLUE?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "gaza-death-toll-milestone",
+      "headline": "Gaza Health Ministry Reports War Death Toll Surpasses 75,000 Amid Fragile Truce",
+      "region": "Middle East",
+      "theme": "Conflict & security",
+      "summary": "Gaza's health ministry announced that the documented death toll from the Israel-Hamas war has reached 75,000, more than a year after a US-brokered ceasefire took effect. Thousands of people remain missing beneath the rubble, with public health infrastructure severely compromised across the territory. In Israel, Foreign Minister Yair Lapid remarked that Gaza's humanitarian crisis contributes nothing to Israeli security and that children should not die in war. International aid agencies continue to warn of severe humanitarian risks as long-term reconstruction remains stalled.",
+      "coverage_note": "Regional Arab outlets emphasized allegations of genocide and systemic destruction, whereas Western reporting focused on the statistical milestone and Lapid's admissions regarding child casualties.",
+      "image": {
+        "url": "https://s.france24.com/media/display/39ac2aee-0300-11f2-94ef-c96e65c7c051/w:1024/p:16x9/1e6ffd39d0a1473af35ae1b1ec7af081fef9b039.jpg",
+        "credit": "France 24",
+        "link": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says"
+      },
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss"
+        },
+        {
+          "source": "France 24",
+          "title": "Death toll in Gaza Strip reaches 75,000, health ministry says",
+          "link": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says"
+        },
+        {
+          "source": "The Hindu",
+          "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry",
+          "link": "https://www.thehindu.com/news/international/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-says-gazas-health-ministry/article71866242.ece"
+        },
+        {
+          "source": "AP",
+          "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnZoTmlIUEtDMkVkT3RsZ0sxMFJ3WDloRTV6cXl1Qlh2VEp1LWtSNWk3bkxBZkJqQ2JzdUtmWDZuQUdrSzY2YU95UU5CWlF3TXR2OUJzSDh5T3VvOWNyN1hnVFZHUG1idlBsTXk5ZVpuT3l0WXAzT0xQd3g3U3g2WU9ob1pXSXhhX0Rjb3NtX2VaZ1ZoT3N1cExlNmpZN2JMNGc?oc=5"
+        },
+        {
+          "source": "Middle East Eye",
+          "title": "Palestinian death toll in Gaza reaches 75,000: Health Ministry",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-death-toll-gaza-reached-75000-health-ministry"
+        }
+      ]
+    },
+    {
+      "key": "israel-eisenkot-netanyahu-protests",
+      "headline": "Netanyahu Urges Fresh Street Protests as PM Eisenkot Pledges Tough Response",
+      "region": "Middle East",
+      "theme": "Elections & government",
+      "summary": "Former Israeli Prime Minister Benjamin Netanyahu called for intensified demonstrations against his successor, Prime Minister Gadi Eisenkot, seeking to capitalize on growing domestic political polarization. Eisenkot's coalition has faced challenges containing civil unrest after earlier right-wing rallies in Tel Aviv deteriorated into violence. In response, Eisenkot pledged to use a firm hand against street violence to preserve law and order. The confrontation illustrates deepening internal political divisions within Israel following the recent change in leadership.",
+      "coverage_note": "",
+      "image": {
+        "url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/2c9ae13c-ef8e-4cbb-8c94-ca42172f2ea8_20998745.jpg?itok=nWCzKQFF&v=1798486328",
+        "credit": "SCMP",
+        "link": "https://www.scmp.com/news/world/middle-east/article/3379601/israels-netanyahu-calls-more-anti-government-protests"
+      },
+      "sources": [
+        {
+          "source": "SCMP",
+          "title": "Israel’s Netanyahu calls for more anti-government protests",
+          "link": "https://www.scmp.com/news/world/middle-east/article/3379601/israels-netanyahu-calls-more-anti-government-protests"
+        },
+        {
+          "source": "AP",
+          "title": "Israel's Eisenkot vows a 'firm hand' after violent anti-government protests, and other Mideast news",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOXZYTnVzS1NWVGRXQ0dvNWdEWDl0VjBDNm1qeDNoN2NpajI4amVWMEk2RFJaZHRwajlNd00tS1RDSWZaSGpFaVhjM1NKcVlRVEVSbDEtMUVzU1BaZE03LTJRSm9WVXkta3QwV2JMUGRVSTVUNE9OWnVaOWp5YUVTcnJQZVV3RTZTeHM5WTA1MS15U1FZQ3l2YlA5MGhUazhmU2ZzS25WYVZfSWM0aXluVVhVVQ?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "japan-takaichi-cabinet-resignations",
+      "headline": "Japanese Education Minister Resigns in Second Cabinet Blow for PM Takaichi",
+      "region": "East Asia",
+      "theme": "Elections & government",
+      "summary": "Japanese Education Minister Yoshihiro Seki stepped down, marking the second cabinet resignation in three months for Prime Minister Sanae Takaichi. The departure raises questions among voters and lawmakers regarding Takaichi's vetting procedures and cabinet management early in her tenure. Analysts warn that repeated resignations threaten to erode the prime minister's approval ratings and distract from ambitious policy initiatives. Takaichi is expected to move rapidly to appoint a replacement ahead of upcoming parliamentary sessions.",
+      "coverage_note": "",
+      "image": {
+        "url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/b5bc7eba-1770-465e-bf4e-e1a6ff52e45b_af29a878.jpg?itok=j3z3x_tg&v=1798502421",
+        "credit": "SCMP",
+        "link": "https://www.scmp.com/week-asia/politics/article/3379606/japans-takaichi-has-lost-second-minister-3-months-will-dent-her-popularity"
+      },
+      "sources": [
+        {
+          "source": "Nikkei Asia",
+          "title": "Japan education minister resigns, second to quit Takaichi cabinet",
+          "link": "https://asia.nikkei.com/politics/japan-education-minister-resigns-second-to-quit-takaichi-cabinet"
+        },
+        {
+          "source": "SCMP",
+          "title": "Japan’s Takaichi has lost a second minister in 3 months. Will this dent her popularity?",
+          "link": "https://www.scmp.com/week-asia/politics/article/3379606/japans-takaichi-has-lost-second-minister-3-months-will-dent-her-popularity"
+        }
+      ]
+    }
+  ],
+  "reading_list": [
+    {
+      "source": "Foreign Policy",
+      "title": "What Trump Really Wants From Cuba",
+      "link": "https://foreignpolicy.com/2026/12/28/united-states-trump-cuba-military-strike-protectorate-drones-havana/",
+      "why": "It provides in-depth strategic analysis of the Trump administration's underlying motivations and historical frameworks driving the military operation against Cuba."
+    },
+    {
+      "source": "The Diplomat",
+      "title": "Bangladesh Wanted Hasina Back. Why Is It Now Resisting Her Return?",
+      "link": "https://thediplomat.com/2026/12/bangladesh-wanted-hasina-back-why-is-it-now-resisting-her-return/",
+      "why": "It unpacks the political paradox of why Bangladesh's interim authorities blocked Sheikh Hasina at the border despite previously demanding her extradition."
+    },
+    {
+      "source": "SCMP",
+      "title": "Inside the new US chip bill: what it targets, how China might retaliate, and what’s next",
+      "link": "https://www.scmp.com/tech/tech-war/article/3379576/inside-new-us-chip-bill-what-it-targets-how-china-might-retaliate-and-whats-next",
+      "why": "It breaks down the complex technical provisions in the US AI chip legislation and outlines potential economic and mineral retaliation from China."
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Why is Sudan accusing Ethiopia of supporting the RSF?",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
+      "why": "It examines the local cross-border dynamics and geopolitical alignments driving the dangerous military confrontation between Sudan and Ethiopia."
+    }
+  ],
+  "warnings": [
+    "Crisis Group: no articles in the last 96h"
+  ],
+  "usage": {
+    "model": "gemini-3.8-flash",
+    "input_tokens": 20968,
+    "output_tokens": 2745,
+    "thinking_tokens": 9065
+  }
+}
