@@ -1,0 +1,391 @@
+{
+  "date": "2026-12-30",
+  "date_long": "Wednesday, 30 December 2026",
+  "generated_at": "2026-12-30T09:35:00+09:00",
+  "overview": "The aftermath of US airstrikes on Havana dominated global diplomacy as Washington stood largely isolated at an emergency UN Security Council session, facing sharp condemnation from rivals, skepticism from European allies, and a push by congressional Democrats to restrict war powers. In Europe, Russia and Ukraine prepared for a major 1,400-person prisoner exchange despite warnings of impending New Year's missile barrages, while NATO allies scrutinized Moscow's rare apology over a cruise missile incursion into Finland. Middle Eastern tensions flared further as deadly airstrikes hit a Yemeni port, naval friction mounted in the Strait of Hormuz, and Iraq ordered the disbanding of an Iran-backed militia brigade. Meanwhile, severe domestic and cross-border instability unfolded across the Global South, including fatal post-crisis unrest in Bangladesh, escalating border skirmishes between Sudan and Ethiopia, and the mass expulsion of minority Arabs from Niger.",
+  "stories": [
+    {
+      "key": "us-cuba-military-tensions",
+      "headline": "US Faces UN Backlash and Congressional Pushback Over Havana Airstrikes",
+      "region": "US",
+      "theme": "Conflict & security",
+      "summary": "The United States faced intense diplomatic pushback at an emergency UN Security Council meeting following airstrikes on a Havana shipyard, with UN Secretary-General António Guterres, China, and Russia condemning the operation as a violation of international law. Traditional allies Britain and France took the rare step of withholding public support, with London stating it had not seen evidence to justify the strikes. In Washington, congressional Democrats announced plans to introduce a war powers measure to restrict military funding and prevent unilateral escalation by the Trump administration. Cuba officially broke diplomatic ties with the US while protesting crowds demonstrated in several countries. Observers are watching whether congressional pressure or international isolation will dissuade the White House from launching further strikes.",
+      "coverage_note": "While international outlets and European allies emphasized the absence of evidence for an imminent Cuban threat, US representatives at the UN defended the operation by asserting Cuba's drone programs mirrored those of Iran and posed a direct risk to the American mainland.",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "source": "BBC World",
+          "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Guardian World",
+          "title": "US isolated as UN security council members condemn attack on Cuba",
+          "link": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
+        },
+        {
+          "source": "CNA",
+          "title": "France, UK make rare break with NATO ally US over Cuba strikes at UN",
+          "link": "https://www.channelnewsasia.com/world/france-uk-make-rare-break-nato-ally-us-over-cuba-strikes-un-6741966"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "US envoy likens Cuba to Houthis at emergency UN meeting",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss"
+        },
+        {
+          "source": "NPR World",
+          "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
+          "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+        },
+        {
+          "source": "SCMP",
+          "title": "US and China clash at UN Security Council over strikes on Cuba",
+          "link": "https://www.scmp.com/news/world/united-states-canada/article/3379725/world-powers-urge-us-halt-cuba-strikes-emergency-un-security-council-session"
+        }
+      ]
+    },
+    {
+      "key": "ukraine-russia-strikes-truce",
+      "headline": "Russia and Ukraine Prepare Major POW Swap Amid Threats of Fresh Barrages",
+      "region": "Europe",
+      "theme": "Conflict & security",
+      "summary": "Russia and Ukraine have agreed to conduct a massive exchange of roughly 1,400 prisoners of war on December 30 and 31, representing the largest swap in nearly five years of full-scale war. The humanitarian exchange comes amid severe military tension, as Ukrainian President Volodymyr Zelenskyy warned that Moscow has readied approximately 70 missiles for a major New Year's Eve barrage targeting the energy grid. Russian drone and rocket strikes on the southern city of Zaporizhzhia killed several people on Tuesday, interrupting hopes for calm ahead of the second scheduled holiday truce. Observers are closely watching whether the prisoner swap concludes as planned and whether Ukraine's air defenses can withstand anticipated strikes on critical infrastructure.",
+      "coverage_note": "",
+      "image": {
+        "url": "https://dam.mediacorp.sg/image/upload/s--wf0re7pT--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-29T170153Z_2_LYNXMPEMBS0LA_RTROPTP_3_IRAN-CRISIS-YEARENDER.JPG?itok=uMmXDQSe",
+        "credit": "CNA",
+        "link": "https://www.channelnewsasia.com/world/russia-ukraine-exchange-1400-prisoners-war-dec-30-31-6741811"
+      },
+      "sources": [
+        {
+          "source": "CNA",
+          "title": "Russia, Ukraine to exchange 1,400 prisoners of war on Dec 30 to 31",
+          "link": "https://www.channelnewsasia.com/world/russia-ukraine-exchange-1400-prisoners-war-dec-30-31-6741811"
+        },
+        {
+          "source": "SCMP",
+          "title": "Russia and Ukraine to swap POWs as Kyiv warns of major missile strike before ceasefire",
+          "link": "https://www.scmp.com/news/world/russia-central-asia/article/3379724/russia-and-ukraine-swap-pows-kyiv-warns-major-missile-strike-ceasefire"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+          "link": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss"
+        },
+        {
+          "source": "France 24",
+          "title": "Russian strikes on Ukraine's Zaporizhzhia kill several ahead of second holiday ceasefire",
+          "link": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire"
+        },
+        {
+          "source": "Reuters",
+          "title": "Zelenskiy says Russia gearing up for new mass attacks on infrastructure",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMGxrYmZYYmpJV2tFNGxKanhDZGt2VVdfX0Q1ZlRxYjN0bFBlNExyTUJvdXQ2ZTlPMzdKeTNURzJjRTJHdU1fdFNCaXJqVzZCSmNHQVNieGxjZVU4cW9FQ1RPclBUbDFiX2JNbWV1QnBiYmpjSTY4WjJjOUU1S2JsczVoOGJZMTFxX2pHYW9EQlJoX0pGQzdpUW1VWWFFMEQzdGVsckJTWTlLZzB1dkJ2SkJqbw?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "yemen-houthi-missile-strikes",
+      "headline": "Deadly Red Sea Port Strikes and Maritime Incidents Escalate Yemen Conflict",
+      "region": "Middle East",
+      "theme": "Conflict & security",
+      "summary": "Airstrikes on the Houthi-controlled Yemeni port city of Mocha killed between 28 and 37 people, according to regional health officials, marking a sharp escalation in regional fighting. The strikes followed claims by Yemen's Houthi movement that it targeted energy installations across Saudi Arabia and issued demands for the immediate evacuation of Saudi Red Sea ports. Maritime tensions simultaneously spread toward the Persian Gulf, where a commercial tanker was damaged in the Strait of Hormuz, with conflicting reports attributing the damage to an aerial projectile or a naval mine. Analysts warn that the widening strikes threaten commercial shipping lanes across both the Red Sea and Gulf waterways.",
+      "coverage_note": "Yemeni and regional sources attributed the Mocha casualties to a Saudi airstrike, while explanations for the Hormuz tanker damage diverged between UK maritime tracking citing a projectile and Iranian naval authorities claiming the vessel struck a naval mine.",
+      "image": {
+        "url": "https://th-i.thgim.com/public/incoming/lti53v/article71870153.ece/alternates/LANDSCAPE_1200/AFP_E3FQ7WG.jpg",
+        "credit": "The Hindu",
+        "link": "https://www.thehindu.com/news/international/28-people-killed-by-strike-in-yemeni-port-health-ministry/article71870148.ece"
+      },
+      "sources": [
+        {
+          "source": "Reuters",
+          "title": "Yemen's Houthis say Saudi airstrike kills 37 in Mocha",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV21raHNRM2VLTFpoX2h1MWhSc2FsdGRzc2lCMG5ra0JBM1lpMTk1Y3djNXBoVjNxeDVEVHVfeGg5bDR4elkyM29kamJMbHF5cVJIMUFOeVFYNC11aHE1S1gxcld6LXhJNjJ5cXd2UWwxY2U3ejJLb0xzNTdQelhjSlZreWpJS25WQ0M4Z1JaMjBoZXpsNUZZbURhUmdVeUd3MGV1dTd6WV9ZckpyWjZ1aThMQ1dNbGZqWWtibE9na3dXQmxheGtGcg?oc=5"
+        },
+        {
+          "source": "Middle East Eye",
+          "title": "Death toll from Saudi strike on Yemen's Red Sea port city rises to 37, says health ministry",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/death-toll"
+        },
+        {
+          "source": "The Hindu",
+          "title": "28 people killed by strike in Yemeni port: Health Ministry",
+          "link": "https://www.thehindu.com/news/international/28-people-killed-by-strike-in-yemeni-port-health-ministry/article71870148.ece"
+        }
+      ]
+    },
+    {
+      "key": "bangladesh-hasina-planned-return",
+      "headline": "Death Toll Rises to 17 in Bangladesh as Military Deploys After Hasina Standoff",
+      "region": "South & Southeast Asia",
+      "theme": "Elections & government",
+      "summary": "Political unrest across Bangladesh triggered by ousted Prime Minister Sheikh Hasina's failed bid to return from exile has left at least 17 people dead, prompting the deployment of army units to several southwestern districts. The interim government launched a nationwide security operation after violent clashes, arson, and vandalism broke out between Awami League loyalists and security forces. The standoff has severely strained bilateral ties with New Delhi after Dhaka summoned the Indian high commissioner to formally protest Hasina's attempt to cross the border. With Hasina condemning the deaths of her supporters and vowing another return attempt despite facing a death sentence, political volatility across the country remains acute.",
+      "coverage_note": "",
+      "image": {
+        "url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/702b23d4-e6e1-4614-908d-4c30c23593be_96100aa8.jpg?itok=FhYHx_ss&v=1798555863",
+        "credit": "SCMP",
+        "link": "https://www.scmp.com/news/asia/south-asia/article/3379713/deaths-rise-17-bangladesh-unrest-over-hasinas-failed-return"
+      },
+      "sources": [
+        {
+          "source": "SCMP",
+          "title": "Deaths rise to 17 from Bangladesh unrest over Hasina’s failed return",
+          "link": "https://www.scmp.com/news/asia/south-asia/article/3379713/deaths-rise-17-bangladesh-unrest-over-hasinas-failed-return"
+        },
+        {
+          "source": "The Hindu",
+          "title": "Bangladesh launches nationwide joint operation amid unrest over Hasina’s failed return bid",
+          "link": "https://www.thehindu.com/news/international/bangladesh-launches-nationwide-joint-operation-amid-unrest-over-hasinas-failed-return-bid/article71870133.ece"
+        },
+        {
+          "source": "BBC World",
+          "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+          "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
+          "link": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "key": "finland-airspace-drone-shootdown",
+      "headline": "NATO Allies Alert as Poland Warns of Russian Strategy After Finland Incursion",
+      "region": "Europe",
+      "theme": "Conflict & security",
+      "summary": "Finnish President Alexander Stubb confirmed that Russian President Vladimir Putin offered a rare apology for an armed cruise missile that crossed into Finnish airspace before being intercepted, attributing the incident to a technical malfunction. However, Polish Prime Minister Donald Tusk warned that Moscow is intentionally using varied diplomatic approaches across European capitals to sow division within NATO after repeated airspace violations. The incident has heightened vigilance along NATO's eastern flank, where defense officials remain cautious regarding Russia's explanations. Allied leaders are assessing whether common air defense protocols should be tightened along the alliance's border.",
+      "coverage_note": "",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ec6b/live/bec1b310-03a1-11f2-857b-116d6e26972c.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "source": "BBC World",
+          "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+          "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "France 24",
+          "title": "Poland's Tusk warns of Russian attempts to divide NATO with airspace violations",
+          "link": "https://www.france24.com/en/europe/20261229-poland-tusk-warns-russian-attempts-divide-nato-airspace-violations"
+        },
+        {
+          "source": "Guardian World",
+          "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+          "link": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia"
+        }
+      ]
+    },
+    {
+      "key": "south-korea-hormuz-naval-mission",
+      "headline": "South Korea Approves Naval Expansion Near Hormuz Despite Iranian Warnings",
+      "region": "East Asia",
+      "theme": "Conflict & security",
+      "summary": "South Korea's parliament voted to expand the operational area of its naval mission into waters south of Oman to protect commercial merchant vessels transiting the Strait of Hormuz. The legislative move drew swift warnings from Iran, which cautioned Seoul against enlarging its military presence near the critical shipping chokepoint. South Korea relies heavily on the Persian Gulf for crude oil imports and has sought to safeguard its energy supplies amidst rising regional hostilities. Attention now turns to whether Iranian forces will increase diplomatic pressure or maritime inspections targeting South Korean commercial tankers.",
+      "coverage_note": "",
+      "image": {
+        "url": "https://dam.mediacorp.sg/image/upload/s--gnSYm3Ko--/c_crop,h_450,w_800,x_0,y_27/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-29T014404Z_1_LYNXMPEMBS02W_RTROPTP_3_IRAN-CRISIS-OMAN-HORMUZ.JPG?itok=pqbFGLVN",
+        "credit": "CNA",
+        "link": "https://www.channelnewsasia.com/east-asia/south-korea-approve-expanded-naval-mission-hormuz-6742151"
+      },
+      "sources": [
+        {
+          "source": "CNA",
+          "title": "South Korean parliament approves expanded naval mission near Hormuz, draws Iranian ire",
+          "link": "https://www.channelnewsasia.com/east-asia/south-korea-approve-expanded-naval-mission-hormuz-6742151"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+          "link": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss"
+        },
+        {
+          "source": "Middle East Eye",
+          "title": "Iran warns South Korea over decision to expand naval mission near Hormuz",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-south-korea-over-decision-expand-naval-mission-near-hormuz"
+        }
+      ]
+    },
+    {
+      "key": "trump-truth-social-court-ruling",
+      "headline": "Federal Judge Finds Trump's Paid Wall Street Social Media Feed Likely Unlawful",
+      "region": "US",
+      "theme": "Other politics",
+      "summary": "A federal judge ruled that President Donald Trump is likely violating the US Constitution by permitting Wall Street firms to pay $100,000 per month for advance access to his Truth Social posts. The controversial setup allowed institutional subscribers to receive market-moving policy statements moments before the general public, triggering fierce ethics and constitutional challenges. The ruling represents a significant legal rebuff to the White House's commercialization of official presidential announcements. Legal experts anticipate further court action to block the feeds as incoming congressional leaders threaten heightened oversight.",
+      "coverage_note": "",
+      "image": {
+        "url": "https://dam.mediacorp.sg/image/upload/s--qrQ2XGrb--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-29T221131Z_2_LYNXMPEMBS1GO_RTROPTP_3_USA-TRUMP-TRUTH-SOCIAL-RULING.JPG?itok=Ji7zQrU3",
+        "credit": "CNA",
+        "link": "https://www.channelnewsasia.com/business/judge-says-paid-access-trumps-social-media-posts-likely-unconstitutional-6742106"
+      },
+      "sources": [
+        {
+          "source": "Guardian World",
+          "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
+          "link": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street"
+        },
+        {
+          "source": "CNA",
+          "title": "Judge says paid access to Trump's social media posts likely unconstitutional",
+          "link": "https://www.channelnewsasia.com/business/judge-says-paid-access-trumps-social-media-posts-likely-unconstitutional-6742106"
+        },
+        {
+          "source": "SCMP",
+          "title": "Trump ‘probably violates Constitution’ with early Truth Social feed to Wall Street: judge",
+          "link": "https://www.scmp.com/news/world/united-states-canada/article/3379732/trump-probably-violates-constitution-early-truth-social-feed-wall-street-judge"
+        },
+        {
+          "source": "AP",
+          "title": "Judge: President Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQR294THNrZzE4RFBKelhJRGNNNVlVSmtyU1RIdnI4bzBLVXFjWkxVdldDdVJMTjJ5dW1iVi1yRTZfR25sQ3IyaFRGWW5fYm1iS1FTMWN4dmNISDFCQjZFQ2tFVlB2WEpEak5RNjhTUjltc1BtWXZVWkEyUTk0elRyRWdOOXBLdDdXTTYwMEVXUmJENnNQSEYtVEg2UFVXNG90?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "sudan-ethiopia-border-conflict",
+      "headline": "UN Warns of Regional Spillover as Ethiopian Troops Allegedly Join Sudan Fighting",
+      "region": "Africa",
+      "theme": "Conflict & security",
+      "summary": "United Nations officials sounded the alarm over mounting casualties and displacement along the Sudan-Ethiopia border, warning of a potential cross-border escalation. Witnesses in Sudan's Gedaref state reported that Ethiopian troops conducted joint operations alongside the paramilitary Rapid Support Forces (RSF), following Khartoum's recent decision to recall its ambassador and declare Ethiopia an aggressor state. Meanwhile, Sudan's internal humanitarian disaster deepened as local doctors reported that at least 69 prisoners died in a single week due to rampant disease in an RSF-administered facility in Darfur. Regional diplomats are calling for urgent dialogue to prevent open interstate conflict between Sudan and Ethiopia.",
+      "coverage_note": "",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/57cc/live/e36e0c40-036f-11f2-b462-6bbda1ac84cb.png",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "source": "BBC World",
+          "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+          "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Middle East Eye",
+          "title": "Ethiopian soldiers attacking Sudan’s Gedaref alongside RSF, witnesses say",
+          "link": "https://www.middleeasteye.net/news/ethiopian-soldiers-attacking-sudans-gedaref-alongside-rsf-witnesses-say"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
+          "link": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "key": "iraq-drone-strike-iran",
+      "headline": "Iraq PM Orders Dismantling of Iran-Backed Brigade Under Escalating US Pressure",
+      "region": "Middle East",
+      "theme": "Conflict & security",
+      "summary": "Iraqi Prime Minister Mohammed Shia al-Sudani issued an order to dismantle an Iran-backed paramilitary brigade, signaling a rare direct step against Tehran's proxy network in the country. The directive comes under intense US pressure on Baghdad to rein in militia factions that have repeatedly threatened US diplomatic facilities and regional commercial hubs. Dismantling such groups poses significant political and security risks for the Iraqi government, which relies on a fragile domestic coalition aligned with several Shiite factions. Observers are tracking whether the targeted militia will comply peacefully or respond with armed pushback against state institutions.",
+      "coverage_note": "",
+      "image": {
+        "url": "https://th-i.thgim.com/public/incoming/6qjwe6/article71870165.ece/alternates/LANDSCAPE_1200/2026-12-29T145937Z_728700575_RC2NROAI1XYK_RTRMADP_3_IRAQ-IRAN-MILITIA.JPG",
+        "credit": "The Hindu",
+        "link": "https://www.thehindu.com/news/international/iraq-pm-orders-dismantling-of-iran-backed-brigade/article71870147.ece"
+      },
+      "sources": [
+        {
+          "source": "The Hindu",
+          "title": "Iraq PM orders dismantling of Iran-backed brigade",
+          "link": "https://www.thehindu.com/news/international/iraq-pm-orders-dismantling-of-iran-backed-brigade/article71870147.ece"
+        },
+        {
+          "source": "DW",
+          "title": "Can Iraq's crackdown on Kataib Hezbollah help Lebanon?",
+          "link": "https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-world-4025-rdf"
+        }
+      ]
+    },
+    {
+      "key": "nigeria-border-closure-migrants",
+      "headline": "Tens of Thousands of Mahamid Arabs Flee Niger Ahead of Year-End Expulsion Deadline",
+      "region": "Africa",
+      "theme": "Other politics",
+      "summary": "Tens of thousands of Mahamid Arabs have fled Niger toward the Nigerian border ahead of a strict year-end expulsion deadline imposed by Niger's military rulers. Displaced families, including individuals born in Niger, have erected makeshift border camps, raising acute concerns over impending statelessness and humanitarian collapse. The mass movement is straining cross-border security and resources in northern Nigeria, where local authorities and communities are struggling to manage the sudden influx. Aid groups are calling for urgent relief assistance as the regional deadline approaches.",
+      "coverage_note": "",
+      "image": {
+        "url": "http://images.euronews.com/articles/stories/10/05/20/63/640x360_cmsv2_15a5f979-e11e-5dd1-af3d-557fbadd0710-10052063.jpg?1798565560",
+        "credit": "Africanews",
+        "link": "http://www.africanews.com/2026/12/29/expelled-arabs-race-from-niger-as-borders-close-deadline-looms/"
+      },
+      "sources": [
+        {
+          "source": "Africanews",
+          "title": "Expelled Arabs race from Niger as borders close, deadline looms",
+          "link": "http://www.africanews.com/2026/12/29/expelled-arabs-race-from-niger-as-borders-close-deadline-looms/"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
+          "link": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "key": "mongolia-buddhism-bogd-enthronement",
+      "headline": "Mongolia Enthrones 11-Year-Old Spiritual Leader, Sparking Chinese Criticism",
+      "region": "East Asia",
+      "theme": "Other politics",
+      "summary": "Mongolia has formally enthroned an 11-year-old boy as its top Buddhist spiritual leader, continuing the historic Bogd lineage after the Dalai Lama publicly recognized him in 2023. The ceremony drew immediate criticism from Beijing, which insists that high-level reincarnations within Tibetan Buddhism require approval from the Chinese government. The enthronement highlights Ulaanbaatar's delicate diplomatic position as it asserts cultural autonomy while maintaining vital economic relations with neighboring China. The succession is widely viewed as an important indicator of future geopolitical friction surrounding the eventual selection of the next Dalai Lama.",
+      "coverage_note": "",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "source": "BBC World",
+          "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+          "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "NPR World",
+          "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+          "link": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism"
+        }
+      ]
+    }
+  ],
+  "reading_list": [
+    {
+      "source": "Foreign Policy",
+      "title": "What Trump’s Cuba Attack Means for 2027",
+      "link": "https://foreignpolicy.com/2026/12/29/us-cuba-strike-trump-security-latin-america-top-stories-2027/",
+      "why": "Explores how the US strikes on Havana are likely to drive regional leaders to diversify their security and diplomatic ties away from Washington in 2027."
+    },
+    {
+      "source": "The Diplomat",
+      "title": "Why China’s Aircraft Carrier Sailed Through the Philippines – Twice",
+      "link": "https://thediplomat.com/2026/12/why-chinas-aircraft-carrier-sailed-through-the-philippines-twice/",
+      "why": "Provides detailed maritime analysis on the strategic implications of Chinese aircraft carrier passages through the Basilan Strait and the First Island Chain."
+    },
+    {
+      "source": "Crisis Group",
+      "title": "The U.S. and Iran Are at a Stalemate. Here’s a Solution.",
+      "link": "https://www.crisisgroup.org/opd/middle-east-north-africa/iran/us-and-iran-are-stalemate-heres-solution",
+      "why": "Offers an in-depth policy roadmap for resolving the diplomatic and military stalemate between the United States and Iran."
+    },
+    {
+      "source": "War on the Rocks",
+      "title": "Ukraine’s Medics Are Innovating on the Battlefield While U.S. Military Medicine Is Missing in Action",
+      "link": "https://warontherocks.com/ukraines-medics-are-innovating-on-the-battlefield-while-u-s-military-medicine-is-missing-in-action/",
+      "why": "Examines how four years of frontline warfare in Ukraine have fostered radical tactical innovations in drone-assisted battlefield medicine."
+    }
+  ],
+  "warnings": [],
+  "usage": {
+    "model": "gemini-3.7-flash",
+    "input_tokens": 22629,
+    "output_tokens": 2976,
+    "thinking_tokens": 9217
+  }
+}
