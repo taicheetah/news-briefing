@@ -1,0 +1,465 @@
+{
+  "date": "2027-01-02",
+  "date_long": "Saturday, 2 January 2027",
+  "generated_at": "2027-01-02T10:03:56+09:00",
+  "overview": "The new year opened with a dramatic military escalation in the Middle East as the United States and Israel launched coordinated airstrikes across Iran, prompting retaliatory ballistic missile fire toward Tel Aviv and Jerusalem. In the United States, President Donald Trump intensified external and domestic confrontations by raising Canadian auto tariffs to 35%, enacting a 15-year ban on Chinese vehicles, and preparing potential follow-up strikes and legal crackdowns over Cuba. Truces and cross-strait rhetoric were severely tested elsewhere, with Russia and Ukraine trading accusations of thousands of ceasefire violations as their holiday pause expired, and Taiwan rejecting Beijing's reunification demands following US enactment of the Porcupine Act. Across Africa and South Asia, a humanitarian ceasefire took effect in the Democratic Republic of the Congo even as armed conflict flared along the Sudan-Ethiopia frontier and between Pakistan and militants across the Afghan border.",
+  "stories": [
+    {
+      "key": "iran-hormuz-naval-tensions",
+      "headline": "US and Israel Launch Fresh Strikes on Iran, Drawing Retaliatory Missile Barrage",
+      "region": "Middle East",
+      "theme": "Conflict & security",
+      "summary": "The United States and Israel launched a major round of coordinated airstrikes across Iran early on Saturday, hitting targets in Tehran, Mashhad, and Hamadan. US President Donald Trump stated the operation was conducted in response to Iran's increasingly brazen conduct, while Israel placed its military on high alert. Tehran swiftly retaliated by launching ballistic missiles toward Israeli cities, triggering sirens and explosions in Tel Aviv and Jerusalem and prompting an internet blackout and airspace closures. The sharp escalation has sent global crude oil prices surging and prompted Britain to evacuate diplomatic personnel from Tehran.",
+      "coverage_note": "Middle East Eye highlighted UK diplomatic efforts urging alternatives to war and reported strikes across Iraq, while Western wires focused on the military exchange and Trump's official statements.",
+      "image": {
+        "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbc%2F15%2F50d90a3045339407b82cdbd086ec%2Fap27001471451475.jpg",
+        "credit": "NPR World",
+        "link": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
+      },
+      "sources": [
+        {
+          "source": "Guardian World",
+          "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+          "link": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
+          "link": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss"
+        },
+        {
+          "source": "NPR World",
+          "title": "The U.S. and Israel have launched new strikes against Iran",
+          "link": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
+        },
+        {
+          "source": "CNA",
+          "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+          "link": "https://www.channelnewsasia.com/world/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting-6746186"
+        },
+        {
+          "source": "SCMP",
+          "title": "US and Israel launch fresh strikes on Iran as Tehran fires back",
+          "link": "https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike"
+        },
+        {
+          "source": "Middle East Eye",
+          "title": "Trump says US struck Iran in missile, aerial and drone attack",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-us-struck-iran-missile-aerial-and-drone-attack"
+        }
+      ]
+    },
+    {
+      "key": "us-cuba-military-tensions",
+      "headline": "Pentagon Prepares Possible Second Cuba Strike as Washington Probes Havana Supporters",
+      "region": "US",
+      "theme": "Conflict & security",
+      "summary": "The Pentagon has begun positioning military assets for potential follow-up strikes against Cuba, as President Donald Trump instructed his administration to use the 1950s Communist Control Act to investigate and target domestic supporters of the Cuban government. Declassified US intelligence released on Friday asserted that Havana relies on Chinese technology to develop military drone systems. Cuban military officials insisted that the drones at the bombed Havana naval shipyard were strictly defensive, while former president Raúl Castro delivered a New Year address asserting that the country would overcome external hostility. The diplomatic fallout continued to spread globally, with Nigeria recalling its ambassador to the United Nations after he publicly condemned the initial US bombardment.",
+      "coverage_note": "US and British newspapers focused on the domestic legal controversy of reviving a 1950s Cold War statute, whereas Cuban officials cited by broadcasters emphasized that their drone capabilities posed no offensive threat.",
+      "image": {
+        "url": "https://th-i.thgim.com/public/incoming/h4w9wl/article71881673.ece/alternates/LANDSCAPE_1200/2026-01-09T194013Z_769710825_RC2VXIAXZJH9_RTRMADP_3_USA-TRUMP-CUBA.JPG",
+        "credit": "The Hindu",
+        "link": "https://www.thehindu.com/news/international/us-prepares-for-possible-second-round-of-strikes-in-cuba-wsj-reports/article71881530.ece"
+      },
+      "sources": [
+        {
+          "source": "The Hindu",
+          "title": "U.S. prepares for possible second round of strikes in Cuba, WSJ reports",
+          "link": "https://www.thehindu.com/news/international/us-prepares-for-possible-second-round-of-strikes-in-cuba-wsj-reports/article71881530.ece"
+        },
+        {
+          "source": "Guardian World",
+          "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+          "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law"
+        },
+        {
+          "source": "BBC World",
+          "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+          "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "SCMP",
+          "title": "Cuba and Nicaragua depending on China for drone systems, US intelligence says",
+          "link": "https://www.scmp.com/news/world/americas/article/3380098/cuba-and-nicaragua-depending-china-drone-systems-us-intelligence-says"
+        },
+        {
+          "source": "Reuters",
+          "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEhaWXRYdHVSUVJCSUZmb3RkSXZTR0xlakdaaVZ6dWN6ODd6SVBiV2VKTUxLdUhGUWNpZkFJTldBSnVLUFQzXzUtN18tSV95bEVqWjZtYnJNTlI1cldWclJqLXJlVWZ1Q2hXeVRWUWs0LWRkTkliNnVUYURvekRWWEpYNXhQb3AtQ196eDY1bVhDbmExeDNuWi1kb3A3RHNOSWlYYWN3YktUc1JCREREY2k1RTdKbDhLczFj?oc=5"
+        },
+        {
+          "source": "AP",
+          "title": "Trump administration probes supporters of Cuban government, citing controversial anti-communist law",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSWI2XzBmYWI3LThpNF8xenhjRVRqWWcxRlBESkpDamQ3TWJzajNGa3lZNWI3eTNBNzIyUWZ2Z21DN0tBb1V3eUhMRnFhdG5XbG9FN1hRUmNsNWZJai1OQWRRUlNlbjhOOEI0TGw4WDJ4LXpDMTVyWDAydFA0dU9nSC1TeUxDb2JVMkp3TE9RaHdlME91Q2lVYWJiMDdvNGFINERGenN5R3g0TlZ0VThSZVNOVG5yOWtwb3hXeHIyRQ?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "ukraine-russia-strikes-truce",
+      "headline": "Ukraine and Russia Trade Truce Violation Accusations as 48-Hour Ceasefire Expires",
+      "region": "Europe",
+      "theme": "Conflict & security",
+      "summary": "A 48-hour New Year ceasefire between Russia and Ukraine came to an end after both sides exchanged thousands of accusations of truce violations. Ukrainian officials reported that Russian artillery and drone attacks killed at least six people and wounded 15 across the frontline during the holiday pause, while Moscow claimed Ukrainian forces breached the ceasefire thousands of times. Despite the widespread infractions, the combatants successfully executed another major prisoner-of-war exchange. As the ceasefire concluded, air raid and missile alerts immediately resumed across Ukraine amid persistent winter power outages.",
+      "coverage_note": "Ukrainian authorities and Western media highlighted civilian deaths caused by Russian strikes during the truce, whereas Russian accounts cited by wire services maintained that the ceasefire had broadly held except for Ukrainian violations.",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "source": "BBC World",
+          "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+          "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Guardian World",
+          "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+          "link": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine"
+        },
+        {
+          "source": "France 24",
+          "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+          "link": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends"
+        },
+        {
+          "source": "CNA",
+          "title": "Russia, Ukraine accuse each other of thousands of New Year truce violations",
+          "link": "https://www.channelnewsasia.com/world/russia-ukraine-accuse-each-other-thousands-new-year-truce-violations-6745686"
+        },
+        {
+          "source": "Reuters",
+          "title": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+          "link": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "key": "us-trade-tariffs-auto-copper",
+      "headline": "Trump Raises Tariffs on Canadian Autos to 35% and Enacts 15-Year Chinese Car Ban",
+      "region": "US",
+      "theme": "Trade & sanctions",
+      "summary": "President Donald Trump widened his trade offensives by raising tariffs on Canadian passenger vehicles and automotive parts from 25% to 35%. Trump also signed into law a bipartisan measure prohibiting imports of Chinese-manufactured automobiles and associated automotive software for at least 15 years. Canadian Prime Minister Mark Carney warned that the auto levies would severely disrupt integrated North American supply chains and pledged retaliatory steps. Meanwhile, Beijing condemned the vehicle ban as blatant protectionism and vowed to enact countermeasures against American economic interests.",
+      "coverage_note": "",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "source": "Guardian World",
+          "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+          "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+        },
+        {
+          "source": "BBC World",
+          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "France 24",
+          "title": "Trump escalates trade war with Canada over vehicle tariffs",
+          "link": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs"
+        },
+        {
+          "source": "Reuters",
+          "title": "US raises tariff on Canadian autos, intensifying trade war",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5"
+        },
+        {
+          "source": "AP",
+          "title": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZkpPdnl5NHUwTXJlQWpLNHdRSmV3bmxQR0h5M0JQVjhJcE5sdEtrRmFQbnN6MXFEYWZya3l3aHk2eElhOFF6Yzc0QnYzam5GRDhZTlBVNDhmNElWdGdPNDJOZ2hhTWVjZzZScTJIV0QwWXNwb0M0ZU5sOV95THhMZThveElGOU9yVXpteXMxMA?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "china-taiwan-reunification-xi-speech",
+      "headline": "Taiwan Rebuffs Beijing Claims as US Enacts Legislation Fast-Tracking Arms Sales",
+      "region": "East Asia",
+      "theme": "Diplomacy & summits",
+      "summary": "Taiwan's president declared that 'Taiwan is Taiwan, China is China,' firmly rejecting Beijing's sovereignty claims following Chinese President Xi Jinping's New Year address emphasizing inevitable reunification. The exchange coincided with Washington enacting the Porcupine Act, bipartisan US legislation designed to fast-track weapons deliveries and ease allied arms transfers to Taipei. Beijing has strongly condemned the defense bill, warning that stepped-up military assistance crosses core red lines. Taiwan's defense leadership welcomed the streamlined procurement channels amid heightened surveillance and naval patrols around the island.",
+      "coverage_note": "",
+      "image": {
+        "url": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/3f29d1a2-2942-4a4e-876c-edda0d77cfc0_9c66f673.jpg?itok=UzoJieq3&v=1798782320",
+        "credit": "SCMP",
+        "link": "https://www.scmp.com/news/china/diplomacy/article/3380031/how-us-porcupine-act-will-fast-track-taiwan-arms-sales-and-allied-transfers"
+      },
+      "sources": [
+        {
+          "source": "Reuters",
+          "title": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDZCcE5xVUNPV21kOU5SQTRNYi1iejhrTGhXbm9uVEt5VWEtV0ktVTNvV1hzbGg4d0pxR0hSTFNTbVZJOGgtWHpuLTJHU2pWUHNUR3RCYkt5eEVEekY4N0lLTlBHNjlRWTd4WmRyZkhTQWRzMHVjTV9nMk9tRTVDcUpTRk5qMFNsTGpXNHRXQUJRaHFjVkk1cUtucTFJV1gzZ2dmd01BaEk4cVFzSEFWRkw2RE5BaTk5YU5uRQ?oc=5"
+        },
+        {
+          "source": "SCMP",
+          "title": "How the US Porcupine Act will fast-track Taiwan arms sales and allied transfers",
+          "link": "https://www.scmp.com/news/china/diplomacy/article/3380031/how-us-porcupine-act-will-fast-track-taiwan-arms-sales-and-allied-transfers"
+        }
+      ]
+    },
+    {
+      "key": "israel-gaza-strikes-eisenkot",
+      "headline": "Israeli Strikes Kill at Least 20 Palestinians in Gaza, Setting Record Toll Under Eisenkot",
+      "region": "Middle East",
+      "theme": "Conflict & security",
+      "summary": "Israeli airstrikes across the Gaza Strip killed at least 20 Palestinians on Friday, including seven members of a single family in Gaza City and several young children. The attacks mark the highest single-day death toll recorded in the enclave since Prime Minister Gadi Eisenkot assumed office with a pledge to eliminate Hamas rule. The Israeli military stated that the strikes targeted militant commanders from Hamas and Palestinian Islamic Jihad. The deadly strikes drew condemnation from regional mediators, further complicating US-led attempts to negotiate disarmament and sustain humanitarian pauses.",
+      "coverage_note": "Arab broadcasters and local health authorities emphasized civilian casualties and the deaths of children, while Israeli military announcements focused on the neutralization of designated militant figures.",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+        "credit": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "source": "BBC World",
+          "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+          "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Guardian World",
+          "title": "Israeli strikes in Gaza kill at least 20 Palestinians",
+          "link": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank"
+        },
+        {
+          "source": "France 24",
+          "title": "Israeli strikes in Gaza kill at least 18, including two children, in grisly start to 2027",
+          "link": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027"
+        },
+        {
+          "source": "CNA",
+          "title": "Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot",
+          "link": "https://www.channelnewsasia.com/world/israeli-strikes-in-gaza-kill-20-in-highest-daily-toll-under-eisenkot-6746051"
+        },
+        {
+          "source": "The Hindu",
+          "title": "Israeli strikes kill at least 18 in Gaza, highest daily toll under Eisenkot",
+          "link": "https://www.thehindu.com/news/international/israeli-strikes-in-gaza-kill-13-including-two-children-rescue-services/article71879624.ece"
+        },
+        {
+          "source": "Middle East Eye",
+          "title": "Turkey condemns Israel attacks on Gaza amid ceasefire",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/turkey-condemns-israel-attacks-gaza-amid-ceasefire"
+        }
+      ]
+    },
+    {
+      "key": "france-macron-farewell-address",
+      "headline": "Macron Defends Decade-Long Legacy in Final New Year Address Ahead of French Election",
+      "region": "Europe",
+      "theme": "Elections & government",
+      "summary": "French President Emmanuel Macron delivered his final New Year's Eve address to the nation, insisting that history will judge his ten years in power before he leaves office this spring. Macron defended his centrist economic and labor reforms while cautioning French citizens against turning toward radical political agendas. The address effectively set the stage for a contentious 2027 presidential campaign where far-right parties are currently polling strongly. European partners are observing the looming transition with concern, wary that a nationalist shift in Paris could erode European Union cohesion and support for Ukraine.",
+      "coverage_note": "",
+      "image": {
+        "url": "https://s.france24.com/media/display/714f2b3a-05f4-11f2-a028-595a5dbdf734/w:1024/p:16x9/EN-20270101-151140-151334-CS.jpg",
+        "credit": "France 24",
+        "link": "https://www.france24.com/en/macron-delivers-his-final-new-year-s-address-ahead-of-departure-this-spring"
+      },
+      "sources": [
+        {
+          "source": "Reuters",
+          "title": "'History shall judge': Macron defends his record in last New Year speech",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN051ZGxCWUluc3pjWmhFeEZQb1FsZTdaOUNjVC1IQ2pLR21PQ09KRGhCUUlWNnI0YjJHWHVYM1VxeVVSUXhaMWhZam43M2NSSGVjcF9MeFZZSHowR09SNEplSnI0YXZUeTJ4S05kMGxSUXgyRXlhb3JvbDJ1WGxiemRPMjFPVUdwS29PYWlpV2hDcEl2STBSbXZWTXFWWUN4dk9VNzBRYm1FM2lG?oc=5"
+        },
+        {
+          "source": "AP",
+          "title": "Macron says in his farewell New Year's Eve address that 'history will judge' his 10 years in power",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYUFlVzVjMXBQb3NYd0R0VHI4MEZQYUd3NDVXdE1nUERJenladjlNX05aMFphM0stVEQ2bWlhYUoxVVdXalFPc2V4ZnRVX0VTODRRcTBRTXN1Q1J3aGZTWFBxWTJ5dWlMQTdEUkFjeUtpU1ViUHdiamwwanpBYWZaT1NJT1NUM1ZBa21OQW51NVFwdXRybjR5Rkw4VQ?oc=5"
+        },
+        {
+          "source": "France 24",
+          "title": "Macron delivers his final New Year's address ahead of departure this spring",
+          "link": "https://www.france24.com/en/macron-delivers-his-final-new-year-s-address-ahead-of-departure-this-spring"
+        }
+      ]
+    },
+    {
+      "key": "lebanon-hezbollah-disarmament-protests",
+      "headline": "UN Peacekeepers Begin Lebanon Withdrawal Following Expiration of 48-Year Mandate",
+      "region": "Middle East",
+      "theme": "Conflict & security",
+      "summary": "The United Nations Interim Force in Lebanon (UNIFIL) has initiated an orderly withdrawal after its nearly 50-year peacekeeping mandate formally concluded on December 31. Under a United Nations Security Council compromise, the approximately 7,500 peacekeepers from 45 nations have a 12-month timeline to draw down operations and hand border security over to the Lebanese Armed Forces. The withdrawal had been strongly sought by Israel and the United States, despite French-led attempts to preserve elements of the mission. The transition leaves southern Lebanon vulnerable to renewed conflict amidst unresolved disputes regarding Hezbollah's disarmament.",
+      "coverage_note": "",
+      "image": {
+        "url": "https://s.france24.com/media/display/ad4b4ef0-05c4-11f2-b77b-b345180e84f4/w:1024/p:16x9/EN-20270101-100402-100548-CS.jpg",
+        "credit": "France 24",
+        "link": "https://www.france24.com/en/unifil-begins-final-year-in-lebanon"
+      },
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+          "link": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss"
+        },
+        {
+          "source": "France 24",
+          "title": "Unifil begins final year in Lebanon",
+          "link": "https://www.france24.com/en/unifil-begins-final-year-in-lebanon"
+        },
+        {
+          "source": "The Hindu",
+          "title": "UN force begins ‘orderly’ withdrawal from Lebanon",
+          "link": "https://www.thehindu.com/news/international/un-force-begins-orderly-withdrawal-from-lebanon/article71881411.ece"
+        }
+      ]
+    },
+    {
+      "key": "dr-congo-humanitarian-ceasefire",
+      "headline": "DR Congo and Eastern Rebel Groups Agree to One-Month Humanitarian Truce",
+      "region": "Africa",
+      "theme": "Conflict & security",
+      "summary": "The government of the Democratic Republic of the Congo and eastern rebel coalitions, including the Front for the Refoundation of the Nation, agreed to a one-month humanitarian ceasefire. The truce, brokered through the Ceasefire Oversight and Verification Mechanism, is intended to permit aid distribution and facilitate health workers containing an active Ebola outbreak in North and South Kivu provinces. The pause was commended by the United Nations, the African Union, and the United States, though early violations and gunfire were reported near Uvira. Humanitarian organizations warn that thousands of newly displaced refugees fleeing into neighboring Burundi remain without adequate shelter and food.",
+      "coverage_note": "",
+      "image": {
+        "url": "https://s.france24.com/media/display/1fb73188-062a-11f2-afdf-b345180e84f4/w:1024/p:16x9/capture-f8da1e0f.jpg",
+        "credit": "France 24",
+        "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire"
+      },
+      "sources": [
+        {
+          "source": "Guardian World",
+          "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+          "link": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups"
+        },
+        {
+          "source": "France 24",
+          "title": "DR Congo and rebel alliance agree to month-long ceasefire",
+          "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire"
+        },
+        {
+          "source": "AllAfrica",
+          "title": "Central Africa: 'Humanitarian Pause' in DR Congo Expected to Aid Relief Efforts But Miss Some Ebola Areas",
+          "link": "https://allafrica.com/stories/202701020001.html"
+        },
+        {
+          "source": "AP",
+          "title": "Congo and rebel groups agree to one-month fighting pause for delivery of humanitarian aid",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSDRlbHB5cDhoTVdtMTBQU3lYbXpCdWNnekFoMWRLYzBRV3pmbXVSRFNKbm1KRGV5aUZZSkp4QTVjS0QyRHVESGtMX2xyMHZjVExMRWJTV0ZxZzZhUzkxeDkxazdTc1ZTbTVMY2V0bzJ2cjBETWk2YjFOZzAtRUxuNWZsR3ZhaWpKTWNCcDlab3p6ejFGWVUyMS16bFIwajhPYm1xZmx4SFhURi1xMVVR?oc=5"
+        },
+        {
+          "source": "Africanews",
+          "title": "New humanitarian pause in DR Congo already undermined by accusations",
+          "link": "http://www.africanews.com/2027/01/01/new-humanitarian-pause-in-dr-congo-already-undermined-by-accusations/"
+        }
+      ]
+    },
+    {
+      "key": "sudan-ethiopia-border-conflict",
+      "headline": "Fighting Flares Along Sudan-Ethiopia Border as Gedaref Strikes Kill Journalist",
+      "region": "Africa",
+      "theme": "Conflict & security",
+      "summary": "Armed clashes along the Sudan-Ethiopia border escalated sharply as cross-border bombardments hit Gedaref state and the border town of Metema, displacing thousands of civilians. An Al Jazeera cameraman was killed in a drone strike on a hotel in Gedaref, illustrating the spreading dangers to media workers covering the front. Ethiopian Prime Minister Abiy Ahmed publicly accused unnamed external parties of exploiting the Sudanese war, while denying accusations from Khartoum that Ethiopia is militarily backing the Rapid Support Forces. The renewed border fighting threatens to engulf regional trade corridors and trigger a wider humanitarian emergency in the Horn of Africa.",
+      "coverage_note": "",
+      "image": {
+        "url": "http://images.euronews.com/articles/stories/10/05/50/66/640x360_cmsv2_aebbb260-45d0-57d9-8b52-87732f906304-10055066.jpg?1798812348",
+        "credit": "Africanews",
+        "link": "http://www.africanews.com/2027/01/01/ethiopians-flee-border-town-after-deadly-bombardments-amid-sudan-conflict/"
+      },
+      "sources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+          "link": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss"
+        },
+        {
+          "source": "Africanews",
+          "title": "Ethiopians flee border town after deadly bombardments amid Sudan conflict",
+          "link": "http://www.africanews.com/2027/01/01/ethiopians-flee-border-town-after-deadly-bombardments-amid-sudan-conflict/"
+        },
+        {
+          "source": "AllAfrica",
+          "title": "Sudan: Al Jazeera Cameraman Eltayib Hassan Killed in Drone Strike in Sudan",
+          "link": "https://allafrica.com/stories/202701010023.html"
+        }
+      ]
+    },
+    {
+      "key": "bangladesh-hasina-planned-return",
+      "headline": "Clashes Kill Six in Bangladesh as Tarique Rahman Seeks Reset in Ties With India",
+      "region": "South & Southeast Asia",
+      "theme": "Elections & government",
+      "summary": "Violent clashes between security forces and supporters of the banned Awami League left at least six people dead and 20 injured in Bangladesh as authorities intensified their security crackdown. The unrest followed the blocked return from exile of ousted Prime Minister Sheikh Hasina, which had paralyzed border transport and raised diplomatic friction with New Delhi. Despite the internal turmoil, cross-border passenger train services resumed on Friday, and Bangladesh leader Tarique Rahman exchanged New Year greetings with Indian Prime Minister Narendra Modi. Rahman announced intentions to reset bilateral ties in 2027, signaling an effort to defuse cross-border tensions.",
+      "coverage_note": "",
+      "image": {
+        "url": "https://th-i.thgim.com/public/incoming/5no15h/article71881675.ece/alternates/LANDSCAPE_1200/AP12_28_2026_000519A.jpg",
+        "credit": "The Hindu",
+        "link": "https://www.thehindu.com/news/international/six-killed-20-injured-in-clashes-between-awami-league-activists-security-forces-in-bangladesh/article71881671.ece"
+      },
+      "sources": [
+        {
+          "source": "The Hindu",
+          "title": "Six killed, 20 injured in clashes between Awami League activists, security forces in Bangladesh",
+          "link": "https://www.thehindu.com/news/international/six-killed-20-injured-in-clashes-between-awami-league-activists-security-forces-in-bangladesh/article71881671.ece"
+        }
+      ]
+    },
+    {
+      "key": "pakistan-balochistan-militant-clashes",
+      "headline": "Pakistan Strikes Militants in Afghanistan and Issues Warning to Taliban After Clashes",
+      "region": "South & Southeast Asia",
+      "theme": "Conflict & security",
+      "summary": "Pakistan conducted targeted airstrikes inside Afghanistan, killing 19 suspected militants following recent high-profile attacks against the Reko Diq mining project and a cadet college. The Pakistani military issued a blunt warning to the Afghan Taliban, demanding that Kabul cease sheltering anti-Pakistan militants or face direct retribution. The retaliatory strikes follow intense ground skirmishes in Balochistan and border areas that left 23 Pakistani soldiers and 45 insurgents dead. The confrontation marks a severe escalation in tensions along the Durand Line, with Islamabad increasingly willing to conduct unilateral cross-border operations.",
+      "coverage_note": "",
+      "image": {
+        "url": "https://th-i.thgim.com/public/incoming/k53llj/article71847770.ece/alternates/LANDSCAPE_1200/Nearby_Shape-wiGNGGJ4P52.3.jpg.jpg",
+        "credit": "The Hindu",
+        "link": "https://www.thehindu.com/news/international/new-pakistani-airstrikes-in-afghanistan-many-killed-scores-injured/article71847749.ece"
+      },
+      "sources": [
+        {
+          "source": "The Hindu",
+          "title": "Pakistan says 19 terrorists killed in targeted strikes in Afghanistan",
+          "link": "https://www.thehindu.com/news/international/new-pakistani-airstrikes-in-afghanistan-many-killed-scores-injured/article71847749.ece"
+        },
+        {
+          "source": "DW",
+          "title": "Pakistan: Dozens killed as Baloch rebels target army post",
+          "link": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-world-4025-rdf"
+        }
+      ]
+    }
+  ],
+  "reading_list": [
+    {
+      "source": "Foreign Policy",
+      "title": "How the Iran War Upended the World",
+      "link": "https://foreignpolicy.com/2026/12/29/iran-war-top-reads-us-israel-geopolitics-energy/",
+      "why": "It offers an extensive geopolitical retrospective on how the prolonged war involving Iran has fundamentally restructured regional alliances and international security dynamics."
+    },
+    {
+      "source": "Foreign Policy",
+      "title": "The Deeper Roots of Trump’s Cuban Folly",
+      "link": "https://foreignpolicy.com/2027/01/01/trump-cuba-deeper-roots-monroe-doctrine/",
+      "why": "It examines the ideological roots and strategic contradictions behind the Trump administration's dramatic military intervention against Cuba."
+    },
+    {
+      "source": "The Diplomat",
+      "title": "Don’t Be Fooled by Political Gridlock – Taiwanese Will Fight for Taiwan",
+      "link": "https://thediplomat.com/2027/01/dont-be-fooled-by-political-gridlock-taiwanese-will-fight-for-taiwan/",
+      "why": "It provides a nuanced assessment of Taiwanese public resolve and national identity amid domestic political polarization and escalating Chinese pressure."
+    },
+    {
+      "source": "The Diplomat",
+      "title": "Bangladesh Kept Sheikh Hasina Out. Can It Keep Her Supporters Out of Politics?",
+      "link": "https://thediplomat.com/2026/12/bangladesh-kept-sheikh-hasina-out-can-it-keep-her-supporters-out-of-politics/",
+      "why": "It explores whether Bangladesh's interim leadership can build a durable democratic framework while legally and politically excluding supporters of the Awami League."
+    }
+  ],
+  "warnings": [
+    "Crisis Group: no articles in the last 96h",
+    "BBC Latin America: no articles in the last 30h",
+    "MercoPress: no articles in the last 30h"
+  ],
+  "usage": {
+    "model": "gemini-3.8-flash",
+    "input_tokens": 21094,
+    "output_tokens": 3336,
+    "thinking_tokens": 15870
+  }
+}
